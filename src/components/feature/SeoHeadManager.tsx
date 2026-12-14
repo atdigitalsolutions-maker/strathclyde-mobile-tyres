@@ -1,18 +1,18 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk").replace(
+const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk").replace(
   /\/+$/,
   ""
 );
 
 const HOME = {
   title:
-    "King Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
+    "Zippy Mobile Tyres Brighton | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "King Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Livingston, Bathgate, Linlithgow and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 322 1736.",
+    "Zippy Mobile Tyres provides professional mobile tyre fitting across Brighton, Worthing, Worthing, Worthing and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01273 115 098.",
   keywords:
-    "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Livingston, mobile tyre fitting Bathgate",
+    "mobile tyre fitting Brighton, Brighton mobile tyres, tyre fitting at home Brighton, emergency tyre fitting Brighton, 24 hour tyre fitting Brighton, mobile tyre fitting Scotland, puncture repair Brighton, mobile tyre fitting Worthing, mobile tyre fitting Worthing",
 };
 
 interface SeoData {
@@ -33,9 +33,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/articles") {
     return {
-      title: "Mobile Tyre Fitting Articles & Guides | King Mobile Tyres",
+      title: "Mobile Tyre Fitting Articles & Guides | Zippy Mobile Tyres",
       description:
-        "Expert guides, tips, and local tyre fitting information from King Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+        "Expert guides, tips, and local tyre fitting information from Zippy Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       keywords:
         "mobile tyre fitting articles, tyre guides, tyre tips UK, tyre safety, mobile tyre fitting advice",
       canonical: `${SITE_URL}/articles`,
@@ -49,7 +49,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     const article = articles.find((a) => a.slug === articleMatch[1]);
     if (article) {
       return {
-        title: `${article.title} | King Mobile Tyres`,
+        title: `${article.title} | Zippy Mobile Tyres`,
         description: article.metaDescription,
         keywords: article.keywords.join(", "),
         canonical: `${SITE_URL}/articles/${article.slug}`,
@@ -61,11 +61,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/areas") {
     return {
-      title: "Mobile Tyre Fitting Coverage Areas | King Mobile Tyres",
+      title: "Mobile Tyre Fitting Coverage Areas | Zippy Mobile Tyres",
       description:
-        "Discover all areas covered by King Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Edinburgh tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Livingston, tyre fitting Bathgate",
+        "mobile tyre fitting areas, Brighton tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Worthing, tyre fitting Worthing",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -89,11 +89,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/locations") {
     return {
-      title: "Our Edinburgh Depot | King Mobile Tyres",
+      title: "Our Brighton Depot | Zippy Mobile Tyres",
       description:
-        "Visit King Mobile Tyres at our Edinburgh depot on 24/7 Mobile Service  -  Edinburgh & The Lothians. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Zippy Mobile Tyres at our Brighton depot on 24/7 Mobile Service  -  Brighton & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
-        "tyre fitting Edinburgh depot, tyre shop Edinburgh, King Mobile Tyres location, Edinburgh tyre centre",
+        "tyre fitting Brighton depot, tyre shop Brighton, Zippy Mobile Tyres location, Brighton tyre centre",
       canonical: `${SITE_URL}/locations`,
       ogType: "website",
     };
@@ -101,11 +101,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/contact") {
     return {
-      title: "Contact King Mobile Tyres | Edinburgh Mobile Tyre Fitting",
+      title: "Contact Zippy Mobile Tyres | Brighton Mobile Tyre Fitting",
       description:
-        "Contact King Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 322 1736 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact Zippy Mobile Tyres for mobile tyre fitting in Brighton. Call 01273 115 098 for quotes, bookings and 24/7 emergency service across Central Scotland.",
       keywords:
-        "contact King Mobile Tyres, mobile tyre fitting Edinburgh contact, tyre fitting quote Edinburgh",
+        "contact Zippy Mobile Tyres, mobile tyre fitting Brighton contact, tyre fitting quote Brighton",
       canonical: `${SITE_URL}/contact`,
       ogType: "website",
     };
