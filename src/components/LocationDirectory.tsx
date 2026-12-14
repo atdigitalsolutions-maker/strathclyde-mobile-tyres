@@ -2,15 +2,16 @@ import { Link } from "react-router-dom";
 import { locationMicrosites } from "../data/locations";
 
 export default function LocationDirectory() {
-  const regions = ["Brighton & Hove", "West Sussex Coast & Downs", "East Sussex Coast & Weald", "Mid Sussex & Gatwick Corridor"] as const;
+  const regions = Array.from(new Set(locationMicrosites.map((loc) => loc.region)));
+
   return (
     <section className="bg-slate-950 text-white py-16 px-4 border-t border-slate-800">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center mb-2">
-          Areas We Cover Across Brighton & Sussex
+          Areas We Cover Across Brighton &amp; Sussex ({locationMicrosites.length} Locations)
         </h2>
-        <p className="text-gray-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (01273 115 098)
+        <p className="text-slate-400 text-center mb-10 text-sm sm:text-base">
+          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (01273 115 098)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (
@@ -25,7 +26,7 @@ export default function LocationDirectory() {
                     <Link
                       key={loc.slug}
                       to={`/mobile-tyre-fitting-${loc.slug}`}
-                      className="bg-slate-900 hover:bg-gray-800 border border-slate-800 px-3 py-2 rounded text-xs sm:text-sm text-gray-300 hover:text-white transition truncate"
+                      className="bg-slate-900 hover:bg-slate-800 border border-slate-800 px-3 py-2 rounded-xl text-xs sm:text-sm text-slate-300 hover:text-white transition truncate"
                     >
                       {loc.name}
                     </Link>
