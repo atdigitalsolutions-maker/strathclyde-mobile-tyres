@@ -6,7 +6,7 @@ const schemas = [
     "@type": "AutoRepair",
     "@id": `${SITE_URL}/#localbusiness`,
     "name": "Zippy Mobile Tyres",
-    "description": "Professional mobile tyre fitting across Brighton and Central Scotland. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
+    "description": "Professional mobile tyre fitting across Brighton and Central Sussex. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
     "telephone": "01273 115 098",
     "priceRange": "GBP GBP ",
@@ -52,7 +52,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Emergency Mobile Tyre Fitting",
-            "description": "24/7 emergency tyre fitting at your location across Brighton and Central Scotland."
+            "description": "24/7 emergency tyre fitting at your location across Brighton and Central Sussex."
           }
         },
         {
@@ -76,7 +76,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Puncture Repair",
-            "description": "Fast on-site puncture repairs across Greater Brighton and Central Scotland."
+            "description": "Fast on-site puncture repairs across Greater Brighton and Central Sussex."
           }
         },
         {
@@ -92,7 +92,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Fleet Tyre Management",
-            "description": "Comprehensive mobile tyre services for commercial fleets across Brighton and Central Scotland."
+            "description": "Comprehensive mobile tyre services for commercial fleets across Brighton and Central Sussex."
           }
         }
       ]
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Brighton do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Brighton  -  City Centre, West End, East End, South Side and Hove  -  plus Worthing, Worthing, Worthing, Worthing, Lewes, Lewes, Lewes and across Central Scotland."
+          "text": "We cover all of Brighton  -  City Centre, West End, East End, South Side and Hove  -  plus Worthing, Worthing, Worthing, Worthing, Lewes, Lewes, Lewes and across Central Sussex."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Brighton?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Brighton and Central Scotland. If you have a blowout or puncture, call 01273 115 098 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Brighton and Central Sussex. If you have a blowout or puncture, call 01273 115 098 and we will come to you  -  day or night."
         }
       }
     ]

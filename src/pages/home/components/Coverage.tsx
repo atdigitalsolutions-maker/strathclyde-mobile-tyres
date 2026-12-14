@@ -44,10 +44,10 @@ export default function Coverage() {
             <h2 className="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               We Cover
               <br />
-              <span className="text-blue-300">Brighton &amp; Central Scotland.</span>
+              <span className="text-blue-300">Brighton &amp; Central Sussex.</span>
             </h2>
             <p className="text-white/60 text-base leading-relaxed mb-10 max-w-md">
-              With our Brighton depot and mobile units across the Central Belt, we serve Greater Brighton
+              With our Brighton depot and mobile units across the Sussex & South Coast, we serve Greater Brighton
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a

@@ -28,7 +28,7 @@ export default function AreasPage() {
             {
               "@type": "CollectionPage",
               "name": "Mobile Tyre Fitting Coverage Areas | Zippy Mobile Tyres",
-              "description": "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "description": "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Sussex. Mobile tyre fitting at your home, office or roadside across 12 locations.",
               "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk"}/areas`,
               "publisher": {
                 "@type": "Organization",

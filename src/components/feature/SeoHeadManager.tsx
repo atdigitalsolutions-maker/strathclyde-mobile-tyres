@@ -10,9 +10,9 @@ const HOME = {
   title:
     "Zippy Mobile Tyres Brighton | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Zippy Mobile Tyres provides professional mobile tyre fitting across Brighton, Worthing, Worthing, Worthing and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01273 115 098.",
+    "Zippy Mobile Tyres provides professional mobile tyre fitting across Brighton, Worthing, Worthing, Worthing and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01273 115 098.",
   keywords:
-    "mobile tyre fitting Brighton, Brighton mobile tyres, tyre fitting at home Brighton, emergency tyre fitting Brighton, 24 hour tyre fitting Brighton, mobile tyre fitting Scotland, puncture repair Brighton, mobile tyre fitting Worthing, mobile tyre fitting Worthing",
+    "mobile tyre fitting Brighton, Brighton mobile tyres, tyre fitting at home Brighton, emergency tyre fitting Brighton, 24 hour tyre fitting Brighton, mobile tyre fitting Sussex, puncture repair Brighton, mobile tyre fitting Worthing, mobile tyre fitting Worthing",
 };
 
 interface SeoData {
@@ -63,9 +63,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Mobile Tyre Fitting Coverage Areas | Zippy Mobile Tyres",
       description:
-        "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Sussex. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Brighton tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Worthing, tyre fitting Worthing",
+        "mobile tyre fitting areas, Brighton tyre coverage, mobile tyre fitting Central Sussex, tyre fitting Worthing, tyre fitting Worthing",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact Zippy Mobile Tyres | Brighton Mobile Tyre Fitting",
       description:
-        "Contact Zippy Mobile Tyres for mobile tyre fitting in Brighton. Call 01273 115 098 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact Zippy Mobile Tyres for mobile tyre fitting in Brighton. Call 01273 115 098 for quotes, bookings and 24/7 emergency service across Central Sussex.",
       keywords:
         "contact Zippy Mobile Tyres, mobile tyre fitting Brighton contact, tyre fitting quote Brighton",
       canonical: `${SITE_URL}/contact`,
