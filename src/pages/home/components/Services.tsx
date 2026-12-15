@@ -2,7 +2,7 @@ const services = [
   {
     title: "Emergency Roadside Fitting",
     description:
-      "Broken down or suffered a blowout? Our rapid-response team reaches you fast  -  wherever you are across Croydon and Central Sussex.",
+      "Broken down or suffered a blowout? Our rapid-response team reaches you fast  -  wherever you are across Croydon and South London & Surrey.",
     icon: "ri-roadster-line",
     features: ["Available 7 days a week", "Rapid response dispatch", "All major roads covered"],
   },
@@ -56,7 +56,7 @@ export default function Services() {
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
               Mobile Tyre Services
               <br />
-              <span className="text-indigo-400">Across Croydon &amp; Central Sussex</span>
+              <span className="text-indigo-400">Across Croydon &amp; South London & Surrey</span>
             </h2>
           </div>
           <p className="text-gray-500 text-base max-w-sm leading-relaxed md:text-right">

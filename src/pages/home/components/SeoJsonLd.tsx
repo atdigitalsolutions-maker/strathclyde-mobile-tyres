@@ -6,7 +6,7 @@ const schemas = [
     "@type": "AutoRepair",
     "@id": `${SITE_URL}/#localbusiness`,
     "name": "Your Mobile Tyres",
-    "description": "Professional mobile tyre fitting across Croydon and Central Sussex. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
+    "description": "Professional mobile tyre fitting across Croydon and South London & Surrey. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
     "telephone": "020 4634 6185",
     "priceRange": "GBP GBP ",
@@ -16,12 +16,12 @@ const schemas = [
     "areaServed": [
       { "@type": "City", "name": "Croydon" },
       { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" },
-      { "@type": "City", "name": "Purley" }
+      { "@type": "City", "name": "Bromley" },
+      { "@type": "City", "name": "Sutton" },
+      { "@type": "City", "name": "Mitcham" },
+      { "@type": "City", "name": "Thornton Heath" },
+      { "@type": "City", "name": "Caterham" },
+      { "@type": "City", "name": "Coulsdon" }
     ],
     "address": {
       "@type": "PostalAddress",
@@ -52,7 +52,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Emergency Mobile Tyre Fitting",
-            "description": "24/7 emergency tyre fitting at your location across Croydon and Central Sussex."
+            "description": "24/7 emergency tyre fitting at your location across Croydon and South London & Surrey."
           }
         },
         {
@@ -76,7 +76,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Puncture Repair",
-            "description": "Fast on-site puncture repairs across Greater Croydon and Central Sussex."
+            "description": "Fast on-site puncture repairs across Greater Croydon and South London & Surrey."
           }
         },
         {
@@ -92,7 +92,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Fleet Tyre Management",
-            "description": "Comprehensive mobile tyre services for commercial fleets across Croydon and Central Sussex."
+            "description": "Comprehensive mobile tyre services for commercial fleets across Croydon and South London & Surrey."
           }
         }
       ]
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Croydon do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Croydon  -  City Centre, West End, East End, South Side and Purley  -  plus Purley, Purley, Purley, Purley, Purley, Purley, Purley and across Central Sussex."
+          "text": "We cover all of Croydon  -  City Centre, West End, East End, South Side and Purley  -  plus Purley, Purley, Purley, Purley, Purley, Purley, Purley and across South London & Surrey."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Croydon?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Croydon and Central Sussex. If you have a blowout or puncture, call 020 4634 6185 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Croydon and South London & Surrey. If you have a blowout or puncture, call 020 4634 6185 and we will come to you  -  day or night."
         }
       }
     ]

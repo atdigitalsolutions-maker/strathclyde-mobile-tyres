@@ -76,27 +76,27 @@ const schema = {
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Bromley",
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Sutton",
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Mitcham",
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Thornton Heath",
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Caterham",
         },
         {
           "@type": "City",
-          name: "Purley",
+          name: "Coulsdon",
         },
       ],
       aggregateRating: {

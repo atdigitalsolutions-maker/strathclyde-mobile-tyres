@@ -10,9 +10,9 @@ const HOME = {
   title:
     "Your Mobile Tyres Croydon | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Your Mobile Tyres provides professional mobile tyre fitting across Croydon, Purley, Purley, Purley and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 020 4634 6185.",
+    "Your Mobile Tyres provides professional mobile tyre fitting across Croydon, Purley, Purley, Purley and South London & Surrey. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 020 4634 6185.",
   keywords:
-    "mobile tyre fitting Croydon, Croydon mobile tyres, tyre fitting at home Croydon, emergency tyre fitting Croydon, 24 hour tyre fitting Croydon, mobile tyre fitting Sussex, puncture repair Croydon, mobile tyre fitting Purley, mobile tyre fitting Purley",
+    "mobile tyre fitting Croydon, Croydon mobile tyres, tyre fitting at home Croydon, emergency tyre fitting Croydon, 24 hour tyre fitting Croydon, mobile tyre fitting Surrey, puncture repair Croydon, mobile tyre fitting Purley, mobile tyre fitting Purley",
 };
 
 interface SeoData {
@@ -63,9 +63,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Mobile Tyre Fitting Coverage Areas | Your Mobile Tyres",
       description:
-        "Discover all areas covered by Your Mobile Tyres across Croydon and Central Sussex. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Your Mobile Tyres across Croydon and South London & Surrey. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Croydon tyre coverage, mobile tyre fitting Central Sussex, tyre fitting Purley, tyre fitting Purley",
+        "mobile tyre fitting areas, Croydon tyre coverage, mobile tyre fitting South London & Surrey, tyre fitting Purley, tyre fitting Purley",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact Your Mobile Tyres | Croydon Mobile Tyre Fitting",
       description:
-        "Contact Your Mobile Tyres for mobile tyre fitting in Croydon. Call 020 4634 6185 for quotes, bookings and 24/7 emergency service across Central Sussex.",
+        "Contact Your Mobile Tyres for mobile tyre fitting in Croydon. Call 020 4634 6185 for quotes, bookings and 24/7 emergency service across South London & Surrey.",
       keywords:
         "contact Your Mobile Tyres, mobile tyre fitting Croydon contact, tyre fitting quote Croydon",
       canonical: `${SITE_URL}/contact`,

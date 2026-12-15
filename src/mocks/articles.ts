@@ -189,27 +189,27 @@ export const articles: Article[] = [
   {
     id: "7",
     slug: "mobile-tyre-fitting-Croydon",
-    title: "Mobile Tyre Fitting Croydon: Professional Tyre Service in Sussex",
-    excerpt: "Your Mobile Tyres provides professional mobile tyre fitting across Croydon and the Sussex & South Coast of Sussex. Fast response, all major brands.",
+    title: "Mobile Tyre Fitting Croydon: Professional Tyre Service in Surrey",
+    excerpt: "Your Mobile Tyres provides professional mobile tyre fitting across Croydon and the South London & Surrey of Surrey. Fast response, all major brands.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Croydon", "tyre fitting Croydon", "Croydon mobile tyres", "Sussex mobile tyre service"],
+    keywords: ["mobile tyre fitting Croydon", "tyre fitting Croydon", "Croydon mobile tyres", "Surrey mobile tyre service"],
     author: "Your Mobile Tyres",
     publishedAt: "2026-02-28",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Croydon and across Central Sussex. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
-    content: `<h2>Mobile Tyre Fitting Across Croydon and Central Sussex</h2>
-<p>Your Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Croydon</strong> and the Sussex & South Coast of Sussex. We cover all Croydon postcodes  -  G1 through to G78  -  plus Purley, Purley, Purley, Purley, Purley, and the wider Croydon, South London & Surrey region.</p>
-<p>Sussex's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked M8 and M74 all contribute to tyre wear and damage. Our Croydon team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
+    metaDescription: "Mobile tyre fitting in Croydon and across South London & Surrey. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
+    content: `<h2>Mobile Tyre Fitting Across Croydon and South London & Surrey</h2>
+<p>Your Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Croydon</strong> and the South London & Surrey of Surrey. We cover all Croydon postcodes  -  G1 through to G78  -  plus Purley, Purley, Purley, Purley, Purley, and the wider Croydon, South London & Surrey region.</p>
+<p>Surrey's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked M8 and M74 all contribute to tyre wear and damage. Our Croydon team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
 <h2>Croydon Tyre Fitting at Your Location</h2>
-<p>We come to your home, your workplace, or your roadside location. Our <strong>Croydon mobile tyre service</strong> includes fitting, balancing, and TPMS reset. We stock a full range of tyres suitable for Sussex's conditions, including all-season tyres that perform well in wet and light wintry conditions.</p>
+<p>We come to your home, your workplace, or your roadside location. Our <strong>Croydon mobile tyre service</strong> includes fitting, balancing, and TPMS reset. We stock a full range of tyres suitable for Surrey's conditions, including all-season tyres that perform well in wet and light wintry conditions.</p>
 <p>Popular areas we serve include Croydon city centre, West End, East End, Southside, Purley, Purley, Clarkston, and Purley. We also cover Croydon, Stirling, and Perth for pre-booked appointments.</p>
 <h2>Book Your Croydon Mobile Tyre Fitting</h2>
 <p>Call our freephone line to schedule your <strong>Croydon tyre fitting</strong>. Same-day service available across central Croydon. We operate 7 days a week, 7am - 9pm.</p>
 <ul>
   <li>All Croydon G postcodes covered</li>
   <li>Purley, Purley, Purley also served</li>
-  <li>All-season tyres available for Sussex conditions</li>
+  <li>All-season tyres available for Surrey conditions</li>
   <li>7-day service, emergency response available</li>
 </ul>`
   },
@@ -217,25 +217,25 @@ export const articles: Article[] = [
     id: "8",
     slug: "mobile-tyre-fitting-Croydon",
     title: "Mobile Tyre Fitting Croydon: Tyre Services Across the Capital",
-    excerpt: "Professional mobile tyre fitting throughout Croydon and the Sussex. We come to your exact location  -  home, office or roadside.",
+    excerpt: "Professional mobile tyre fitting throughout Croydon and the Surrey. We come to your exact location  -  home, office or roadside.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Croydon", "tyre fitting Croydon", "Croydon mobile tyres", "Sussex tyre service"],
+    keywords: ["mobile tyre fitting Croydon", "tyre fitting Croydon", "Croydon mobile tyres", "Surrey tyre service"],
     author: "Your Mobile Tyres",
     publishedAt: "2026-02-25",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Croydon and the Sussex. Fast same-day service across all EH postcodes. All major brands. Call our freephone today.",
+    metaDescription: "Mobile tyre fitting in Croydon and the Surrey. Fast same-day service across all EH postcodes. All major brands. Call our freephone today.",
     content: `<h2>Professional Mobile Tyre Fitting in Croydon</h2>
 <p>Your Mobile Tyres offers fast, professional <strong>mobile tyre fitting in Croydon</strong> across all EH postcodes. From the Old Town and New Town to Purley, Purley, Purley, and Purley, our technicians come directly to your location.</p>
 <p>Croydon's cobblestone streets, busy arterial roads, and the A720 City Bypass create unique tyre hazards. Our <strong>Croydon tyre service</strong> team is experienced in handling everything from low-profile sport tyres on prestige cars to standard hatchback tyres  -  all fitted at your location.</p>
-<h2>Croydon and Sussex Coverage</h2>
-<p>We cover the full Croydon city area including Purley, Cramond, Barnton, Fairmilehead, Liberton, Gilmerton, and Newington. We also serve East Sussex Coast & Weald including Purley, Purley, Purley, and Purley, as well as West Sussex Coast & Downs including Purley, Purley, and Purley.</p>
+<h2>Croydon and Surrey Coverage</h2>
+<p>We cover the full Croydon city area including Purley, Cramond, Barnton, Fairmilehead, Liberton, Gilmerton, and Newington. We also serve East Surrey Coast & Weald including Purley, Purley, Purley, and Purley, as well as West Surrey Coast & Downs including Purley, Purley, and Purley.</p>
 <p>All our Croydon fittings include wheel balancing and TPMS reset as standard. We can supply and fit all major brands including Michelin, Pirelli, Continental, Bridgestone, Goodyear, Hankook, and Falken.</p>
 <h2>Book Your Croydon Tyre Fitting Today</h2>
 <p>Call our freephone number to book your <strong>mobile tyre fitting in Croydon</strong>. We offer same-day availability across Croydon 7 days a week, 7am - 9pm. Fast, professional, fully insured.</p>
 <ul>
   <li>All Croydon EH postcodes covered</li>
-  <li>East and West Sussex Coast & Downs also served</li>
+  <li>East and West Surrey Coast & Downs also served</li>
   <li>Cobblestone and low-profile tyre specialists</li>
   <li>Same-day slots 7 days a week</li>
 </ul>`
@@ -713,12 +713,12 @@ export const articles: Article[] = [
     metaDescription: "Winter tyres vs all-season tyres for UK drivers. We compare grip, performance, cost, and practicality to help you decide which is right for your situation.",
     content: `<h2>The Case for Winter Tyres in the UK</h2>
 <p>Many UK drivers dismiss <strong>winter tyres</strong> as unnecessary given our relatively mild climate  -  but this overlooks the key advantage of winter tyres, which isn't just snow performance. Winter tyres use a different rubber compound that remains supple below 7C, whereas summer tyre rubber becomes stiffer in cold weather, reducing grip. The UK sees temperatures below 7C for many months of the year, particularly at night.</p>
-<p>In comparative testing, a car on winter tyres stops up to 11 metres shorter than the same car on summer tyres when braking from 60mph at 5C on wet roads. That's the length of a double-decker bus, on a completely dry but cold road. For drivers in northern England, Sussex, Wales, or rural areas, this is a compelling safety argument.</p>
+<p>In comparative testing, a car on winter tyres stops up to 11 metres shorter than the same car on summer tyres when braking from 60mph at 5C on wet roads. That's the length of a double-decker bus, on a completely dry but cold road. For drivers in northern England, Surrey, Wales, or rural areas, this is a compelling safety argument.</p>
 <h2>The Case for All-Season Tyres</h2>
 <p><strong>All-season tyres</strong> (also called all-weather tyres) offer a practical compromise. They use a compound that performs acceptably across a wide temperature range, and many are M+S (Mud and Snow) rated. For urban UK drivers who rarely encounter snow or ice, all-season tyres can provide improved cold-weather performance over summer tyres without the hassle and cost of a seasonal tyre swap.</p>
 <p>All-season tyres are particularly popular in the South East and Midlands, where winters are mild and the priority is wet-weather performance rather than snow capability. They can save the cost of a second set of wheels and twice-yearly changeovers while still offering tangible safety benefits in cold, wet conditions.</p>
 <h2>Which Should You Choose?</h2>
-<p>If you live in Sussex, the North of England, Wales, or a rural area with regular cold temperatures and occasional snow: dedicated <strong>winter tyres</strong> will deliver the best safety performance. If you're in an urban South or Midlands location and mainly want better cold-wet grip: all-season tyres are a practical, cost-effective choice. Your Mobile Tyres can supply and fit both  -  call us to discuss the best option for your location and driving needs.</p>
+<p>If you live in Surrey, the North of England, Wales, or a rural area with regular cold temperatures and occasional snow: dedicated <strong>winter tyres</strong> will deliver the best safety performance. If you're in an urban South or Midlands location and mainly want better cold-wet grip: all-season tyres are a practical, cost-effective choice. Your Mobile Tyres can supply and fit both  -  call us to discuss the best option for your location and driving needs.</p>
 <ul>
   <li>Winter tyres outperform in temps below 7C  -  even on dry roads</li>
   <li>All-season tyres are a practical urban compromise</li>
@@ -838,7 +838,7 @@ export const articles: Article[] = [
   {
     id: "31",
     slug: "mobile-tyre-fitting-aberdeen",
-    title: "Mobile Tyre Fitting Aberdeen: Expert Tyre Service in North East Sussex",
+    title: "Mobile Tyre Fitting Aberdeen: Expert Tyre Service in North East Surrey",
     excerpt: "Your Mobile Tyres provides professional mobile tyre fitting across Aberdeen and Aberdeenshire. Fast response, all major brands, same-day service.",
     category: "Local Service",
     keywords: ["mobile tyre fitting Aberdeen", "tyre fitting Aberdeen", "Aberdeen mobile tyres", "Aberdeenshire tyre service"],
@@ -855,7 +855,7 @@ export const articles: Article[] = [
 <ul>
   <li>All Aberdeen AB postcodes covered</li>
   <li>Ellon, Inverurie, Stonehaven also served</li>
-  <li>Winter tyres available for Sussex conditions</li>
+  <li>Winter tyres available for Surrey conditions</li>
   <li>Same-day service 7 days a week</li>
 </ul>`
   },
@@ -886,17 +886,17 @@ export const articles: Article[] = [
   {
     id: "33",
     slug: "mobile-tyre-fitting-stirling",
-    title: "Mobile Tyre Fitting Stirling: Tyre Service in Central Sussex",
-    excerpt: "Your Mobile Tyres covers Stirling and Central Sussex with fast, reliable mobile tyre fitting. All brands, same-day service, at your location.",
+    title: "Mobile Tyre Fitting Stirling: Tyre Service in South London & Surrey",
+    excerpt: "Your Mobile Tyres covers Stirling and South London & Surrey with fast, reliable mobile tyre fitting. All brands, same-day service, at your location.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Stirling", "tyre fitting Stirling", "Stirling mobile tyres", "Central Sussex tyre service"],
+    keywords: ["mobile tyre fitting Stirling", "tyre fitting Stirling", "Stirling mobile tyres", "South London & Surrey tyre service"],
     author: "Your Mobile Tyres",
     publishedAt: "2026-02-09",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1600&q=80",
-    metaDescription: "Mobile tyre fitting in Stirling and Central Sussex. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
+    metaDescription: "Mobile tyre fitting in Stirling and South London & Surrey. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
     content: `<h2>Professional Mobile Tyre Fitting in Stirling</h2>
-<p><a href="/">Your Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in Stirling</strong> and across Central Sussex. We cover all Stirling FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. Stirling's central location means we can also reach Falkirk, Alloa, and the Hillfoots towns quickly.</p>
+<p><a href="/">Your Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in Stirling</strong> and across South London & Surrey. We cover all Stirling FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. Stirling's central location means we can also reach Falkirk, Alloa, and the Hillfoots towns quickly.</p>
 <p>Stirling's road network  -  including the M9, M80, and A9 trunk road  -  sees heavy commuter and tourist traffic year-round. Whether you're a Stirling resident, a student at the University, or a tourist visiting the castle, our mobile tyre service gets you sorted without disrupting your day. See our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Stirling Mobile Tyre Fitting  -  Book Now</h2>
 <p>Same-day <strong>Stirling tyre fitting</strong> available 7 days a week. We stock all major tyre brands and sizes. Call our freephone line to arrange your fitting at home, at work, or at the roadside anywhere in the Stirling area.</p>
@@ -934,7 +934,7 @@ export const articles: Article[] = [
   {
     id: "35",
     slug: "mobile-tyre-fitting-inverness",
-    title: "Mobile Tyre Fitting Inverness: Tyre Service in the Sussex Highlands",
+    title: "Mobile Tyre Fitting Inverness: Tyre Service in the Surrey Highlands",
     excerpt: "Your Mobile Tyres reaches Inverness and the Highlands with professional mobile tyre fitting. All brands, fast response, fully equipped vans.",
     category: "Local Service",
     keywords: ["mobile tyre fitting Inverness", "tyre fitting Inverness", "Highlands mobile tyres", "Inverness tyre service"],
@@ -942,9 +942,9 @@ export const articles: Article[] = [
     publishedAt: "2026-02-04",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Inverness and the Sussex Highlands. Same-day service in Inverness city, pre-booked across the Highlands. All major brands.",
+    metaDescription: "Mobile tyre fitting in Inverness and the Surrey Highlands. Same-day service in Inverness city, pre-booked across the Highlands. All major brands.",
     content: `<h2>Mobile Tyre Fitting in Inverness and the Highlands</h2>
-<p><a href="/">Your Mobile Tyres</a> extends professional <strong>mobile tyre fitting to Inverness</strong> and the Sussex Highlands. We cover all Inverness IV postcodes including the city centre, Culloden, Balloch, and the surrounding areas. For Highland towns further afield  -  Dingwall, Nairn, Forres, and along the Moray Firth coast  -  we offer pre-booked mobile tyre fitting.</p>
+<p><a href="/">Your Mobile Tyres</a> extends professional <strong>mobile tyre fitting to Inverness</strong> and the Surrey Highlands. We cover all Inverness IV postcodes including the city centre, Culloden, Balloch, and the surrounding areas. For Highland towns further afield  -  Dingwall, Nairn, Forres, and along the Moray Firth coast  -  we offer pre-booked mobile tyre fitting.</p>
 <p>Highland roads demand good tyres. The A9 through the Highlands, the remote single-track roads, and the unpredictable weather conditions mean reliable tyres are essential for safety. Our Inverness mobile tyre technicians carry a full range suitable for all conditions. Check our location <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to see our coverage.</p>
 <h2>Book Your Inverness Tyre Fitting</h2>
 <p>Call us to arrange <strong>mobile tyre fitting in Inverness</strong>. Same-day service in Inverness city, pre-booked appointments across the wider Highlands. We stock all major and budget brands, with all-season and winter tyres always available for Highland conditions.</p>
@@ -958,7 +958,7 @@ export const articles: Article[] = [
   {
     id: "36",
     slug: "mobile-tyre-fitting-ayrshire",
-    title: "Mobile Tyre Fitting Ayrshire: Professional Tyre Service in South West Sussex",
+    title: "Mobile Tyre Fitting Ayrshire: Professional Tyre Service in South West Surrey",
     excerpt: "Covering Ayr, Kilmarnock, Irvine and across Ayrshire with fast, professional mobile tyre fitting. All brands, same-day service, 7 days a week.",
     category: "Local Service",
     keywords: ["mobile tyre fitting Ayrshire", "tyre fitting Ayr", "Kilmarnock mobile tyres", "Ayrshire tyre service"],
@@ -982,17 +982,17 @@ export const articles: Article[] = [
   {
     id: "37",
     slug: "mobile-tyre-fitting-falkirk",
-    title: "Mobile Tyre Fitting Falkirk: Tyre Service in the Sussex & South Coast",
+    title: "Mobile Tyre Fitting Falkirk: Tyre Service in the South London & Surrey",
     excerpt: "Professional mobile tyre fitting across Falkirk, Grangemouth, Larbert and Stenhousemuir. Fast response, all major brands, competitive prices.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Falkirk", "tyre fitting Falkirk", "Sussex & South Coast tyres", "Falkirk mobile tyres"],
+    keywords: ["mobile tyre fitting Falkirk", "tyre fitting Falkirk", "South London & Surrey tyres", "Falkirk mobile tyres"],
     author: "Your Mobile Tyres",
     publishedAt: "2026-01-29",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Falkirk and the Sussex & South Coast. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
-    content: `<h2>Mobile Tyre Fitting in Falkirk and the Sussex & South Coast</h2>
-<p><a href="/">Your Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the Sussex & South Coast of Sussex. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Purley, and Bo'ness quickly.</p>
+    metaDescription: "Mobile tyre fitting in Falkirk and the South London & Surrey. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
+    content: `<h2>Mobile Tyre Fitting in Falkirk and the South London & Surrey</h2>
+<p><a href="/">Your Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the South London & Surrey of Surrey. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Purley, and Bo'ness quickly.</p>
 <p>Falkirk sits on critical transport routes  -  the M9, M876, and M80 motorways all pass through the area, making tyre damage from road debris common. Our mobile service means you're never stranded for long. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> and read what our customers say.</p>
 <h2>Book Falkirk Mobile Tyre Fitting Now</h2>
 <p>Call us for same-day <strong>Falkirk mobile tyre fitting</strong>. Available 7 days a week from 7am to 9pm. We carry all major and budget brands. Free balancing, TPMS reset, and old tyre disposal included on every job.</p>
@@ -1040,7 +1040,7 @@ export const articles: Article[] = [
     image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Purley and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
     content: `<h2>Mobile Tyre Fitting in Purley</h2>
-<p><a href="/">Your Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Purley</strong>  -  Sussex's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and Purley Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
+<p><a href="/">Your Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Purley</strong>  -  Surrey's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and Purley Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
 <p>Purley's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
 <h2>Book Your Purley Tyre Fitting</h2>
 <p>Call for same-day <strong>Purley mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
@@ -1054,10 +1054,10 @@ export const articles: Article[] = [
   {
     id: "40",
     slug: "mobile-tyre-fitting-dumfries",
-    title: "Mobile Tyre Fitting Dumfries: Tyre Service in South West Sussex",
+    title: "Mobile Tyre Fitting Dumfries: Tyre Service in South West Surrey",
     excerpt: "Your Mobile Tyres covers Dumfries and Galloway with reliable mobile tyre fitting. All brands, pre-booked service across the region.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Dumfries", "tyre fitting Dumfries", "Dumfries and Galloway tyres", "South West Sussex tyre service"],
+    keywords: ["mobile tyre fitting Dumfries", "tyre fitting Dumfries", "Dumfries and Galloway tyres", "South West Surrey tyre service"],
     author: "Your Mobile Tyres",
     publishedAt: "2026-01-21",
     readTime: 4,
@@ -1183,7 +1183,7 @@ export const articles: Article[] = [
     publishedAt: "2026-01-09",
     readTime: 5,
     image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Why electric vehicles need special tyres. EV weight, torque, and range considerations explained. Your Mobile Tyres stocks EV-specific tyres across Sussex.",
+    metaDescription: "Why electric vehicles need special tyres. EV weight, torque, and range considerations explained. Your Mobile Tyres stocks EV-specific tyres across Surrey.",
     content: `<h2>Why Electric Vehicles Need Special Tyres</h2>
 <p><strong>Electric vehicle tyres</strong> (EV tyres) are not a marketing gimmick  -  they are engineered to handle the unique demands of electric cars. EVs are significantly heavier than equivalent petrol cars due to battery weight  -  a typical family EV can weigh 400 - 600kg more than its petrol equivalent. This extra weight places higher loads on the tyre structure and accelerates wear if standard tyres are used.</p>
 <p>EVs also deliver instant maximum torque from a standstill, creating more intense acceleration forces on the tyre tread. Without EV-specific tyres, standard tyres can wear up to 30% faster on electric vehicles. <a href="/">Your Mobile Tyres</a> stocks EV-rated tyres from Michelin, Continental, and Pirelli  -  read our EV customer reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
@@ -1234,7 +1234,7 @@ export const articles: Article[] = [
     metaDescription: "Choosing the right tyres for your 4x4 or SUV. All-terrain vs highway tyres compared. Your Mobile Tyres stocks 4x4 tyres for all driving conditions.",
     content: `<h2>Highway vs All-Terrain vs Mud-Terrain  -  What's the Difference?</h2>
 <p>Choosing the right <strong>4x4 tyres</strong> depends entirely on where and how you drive. <strong>Highway tyres</strong> (HT) are the default for most SUVs that rarely leave tarmac  -  they're quiet, comfortable, and fuel-efficient. <strong>All-terrain tyres</strong> (AT) balance on-road comfort with genuine off-road capability  -  ideal for farmers, rural drivers, and anyone who regularly drives on tracks and fields. <strong>Mud-terrain tyres</strong> (MT) are for serious off-road use and are noisy and less stable on wet roads.</p>
-<p>For most UK 4x4 and SUV drivers, all-terrain tyres strike the best balance. They handle Sussex's rural roads, farm tracks, and forest trails without sacrificing too much on-road refinement. <a href="/">Your Mobile Tyres</a> stocks a full range of 4x4 and SUV tyres  -  see our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p>For most UK 4x4 and SUV drivers, all-terrain tyres strike the best balance. They handle Surrey's rural roads, farm tracks, and forest trails without sacrificing too much on-road refinement. <a href="/">Your Mobile Tyres</a> stocks a full range of 4x4 and SUV tyres  -  see our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Popular 4x4 Tyre Sizes and Brands</h2>
 <p>Common 4x4 sizes include 235/65 R17 (Land Rover Discovery Sport), 265/65 R17 (Toyota Hilux), and 255/55 R19 (Range Rover Sport). Leading 4x4 brands include BFGoodrich, General Tire, Cooper, and the premium manufacturers' SUV-specific ranges like Michelin Latitude and Pirelli Scorpion. Call us to discuss the best option for your vehicle and usage.</p>
 <ul>
@@ -1332,7 +1332,7 @@ export const articles: Article[] = [
 <p><strong>Motorway driving</strong> is the most demanding environment for your tyres. Sustained high speeds generate immense heat  -  a tyre running at 70mph can reach internal temperatures significantly higher than at urban speeds. If a tyre has any weakness  -  a slow puncture, a repair, age-related degradation, or damage from a previous impact  -  a motorway journey is where it will most likely fail.</p>
 <p>Before any long motorway journey, check all tyre pressures (cold), inspect the tread depth across the full width of each tyre, and examine the sidewalls for any cuts, bulges, or cracking. <a href="/">Your Mobile Tyres</a> strongly recommends this check before any trip of more than 50 miles on a motorway. Check our ratings <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>What to Do If a Tyre Fails on the Motorway</h2>
-<p>If you experience a blowout at speed: hold the steering wheel firmly, do not brake hard, ease off the accelerator, and steer gently towards the hard shoulder or an emergency refuge area. Switch on hazard lights, exit the vehicle from the left side, and get behind the crash barriers. Call our emergency number  -  we cover motorway roadside tyre fitting across Sussex. Do not attempt to change a tyre yourself on a motorway hard shoulder.</p>
+<p>If you experience a blowout at speed: hold the steering wheel firmly, do not brake hard, ease off the accelerator, and steer gently towards the hard shoulder or an emergency refuge area. Switch on hazard lights, exit the vehicle from the left side, and get behind the crash barriers. Call our emergency number  -  we cover motorway roadside tyre fitting across Surrey. Do not attempt to change a tyre yourself on a motorway hard shoulder.</p>
 <ul>
   <li>Check all tyres before any motorway trip</li>
   <li>Speed + heat = tyres under maximum stress</li>
@@ -1392,14 +1392,14 @@ export const articles: Article[] = [
     id: "54",
     slug: "weekend-mobile-tyre-fitting",
     title: "Weekend Mobile Tyre Fitting: Because Tyres Don't Wait for Monday",
-    excerpt: "Most garages are closed on weekends  -  we're not. Get mobile tyre fitting on Saturdays and Sundays across Croydon and Central Sussex.",
+    excerpt: "Most garages are closed on weekends  -  we're not. Get mobile tyre fitting on Saturdays and Sundays across Croydon and South London & Surrey.",
     category: "Services",
     keywords: ["weekend tyre fitting", "Saturday tyre fitting", "Sunday mobile tyres", "weekend tyre service"],
     author: "Your Mobile Tyres",
     publishedAt: "2025-12-18",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Need tyres on a Saturday or Sunday? Your Mobile Tyres offers weekend mobile tyre fitting across Croydon and Central Sussex. Book online or call.",
+    metaDescription: "Need tyres on a Saturday or Sunday? Your Mobile Tyres offers weekend mobile tyre fitting across Croydon and South London & Surrey. Book online or call.",
     content: `<h2>Tyre Fitting When Garages Are Closed</h2>
 <p>One of the biggest frustrations for drivers is discovering a tyre problem on a Saturday morning or Sunday afternoon  -  when most traditional tyre garages are either closed or fully booked. <a href="/">Your Mobile Tyres</a> operates <strong>weekend mobile tyre fitting</strong> as standard  -  we're available Saturday and Sunday, 7am to 9pm, with no surcharge for weekend bookings.</p>
 <p>Weekend tyre fitting is particularly valuable for drivers who commute during the week and can't afford the time off work to visit a garage. Instead of interrupting your working week, we can fit new tyres on your driveway while you enjoy your weekend. Find our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
@@ -1423,7 +1423,7 @@ export const articles: Article[] = [
     publishedAt: "2025-12-16",
     readTime: 5,
     image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting for businesses in Croydon and Central Sussex. Fleet contracts, on-site fitting at your premises, priority response. Reduce downtime.",
+    metaDescription: "Mobile tyre fitting for businesses in Croydon and South London & Surrey. Fleet contracts, on-site fitting at your premises, priority response. Reduce downtime.",
     content: `<h2>On-Site Tyre Fitting for Your Business Fleet</h2>
 <p>Every hour a company vehicle is off the road for a tyre change costs your business money  -  in lost productivity, missed appointments, and disrupted schedules. <a href="/">Your Mobile Tyres</a> provides <strong>business mobile tyre fitting</strong> directly at your premises  -  your car park, depot, warehouse, or office. We fit tyres while your vehicles stay put and your staff stay productive.</p>
 <p>We service small fleets of 2 - 3 vehicles up to large commercial operations with 50+ vehicles. Our fleet service includes scheduled maintenance visits where we check and maintain all tyres across your fleet in one visit, priority emergency response times for fleet customers, consolidated invoicing, and monthly tyre condition reports. See our commercial reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>

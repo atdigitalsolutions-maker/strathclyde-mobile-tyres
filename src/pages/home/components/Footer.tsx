@@ -10,9 +10,9 @@ const footerLinks = {
   Coverage: [
     { label: "Croydon City Centre", href: "/areas/Croydon-city-centre" },
     { label: "Purley", href: "/areas/Purley" },
-    { label: "Purley", href: "/areas/east-kilbride" },
-    { label: "Purley", href: "/areas/Purley" },
-    { label: "Purley", href: "/areas/Purley" },
+    { label: "Bromley", href: "/areas/east-kilbride" },
+    { label: "Sutton", href: "/areas/Purley" },
+    { label: "Mitcham", href: "/areas/Purley" },
     { label: "All Croydon Areas", href: "/areas" },
   ],
   Company: [

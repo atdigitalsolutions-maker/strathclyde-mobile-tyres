@@ -1,24 +1,24 @@
 const areas = [
   "Croydon City Centre",
   "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
-  "Purley",
+  "Bromley",
+  "Sutton",
+  "Mitcham",
+  "Thornton Heath",
+  "Caterham",
+  "Coulsdon",
+  "Beckenham",
+  "Orpington",
+  "Wallington",
+  "Carshalton",
+  "Morden",
+  "Streatham",
+  "Crystal Palace",
+  "Selsdon",
+  "Sanderstead",
+  "Shirley",
+  "Addiscombe",
+  "Redhill",
 ];
 
 export default function Coverage() {
@@ -44,10 +44,10 @@ export default function Coverage() {
             <h2 className="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               We Cover
               <br />
-              <span className="text-indigo-300">Croydon &amp; Central Sussex.</span>
+              <span className="text-indigo-300">Croydon, South London &amp; Surrey.</span>
             </h2>
             <p className="text-white/60 text-base leading-relaxed mb-10 max-w-md">
-              With our Croydon depot and mobile units across the Sussex & South Coast, we serve Greater Croydon
+              With our Croydon depot and mobile units across the South London & Surrey, we serve Greater Croydon
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
