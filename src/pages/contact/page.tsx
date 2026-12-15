@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.yourmobiletyres.co.uk";
 
 const location = {
-  name: "Brighton Depot",
-  address: "Brighton & Sussex",
-  city: "Brighton",
+  name: "Croydon Depot",
+  address: "Croydon, South London & Surrey",
+  city: "Croydon",
   postcode: "",
-  phone: "01273 115 098",
+  phone: "020 4634 6185",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
@@ -17,8 +17,8 @@ const contactCards = [
   {
     icon: "ri-phone-line",
     title: "Call Us",
-    lines: ["01273 115 098"],
-    action: "tel:01273 115 098",
+    lines: ["020 4634 6185"],
+    action: "tel:020 4634 6185",
     actionText: "Call Now",
   },
   {
@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `Zippy Mobile Tyres`,
+      name: `Your Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,
@@ -68,35 +68,35 @@ const schema = {
       areaServed: [
         {
           "@type": "City",
-          name: "Brighton",
+          name: "Croydon",
         },
         {
           "@type": "City",
-          name: "Worthing",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Worthing",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Worthing",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Worthing",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Lewes",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Lewes",
+          name: "Purley",
         },
         {
           "@type": "City",
-          name: "Lewes",
+          name: "Purley",
         },
       ],
       aggregateRating: {
@@ -111,7 +111,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Alistair MacLeod" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Had a blowout on the M8 near Brighton Marina at 6 in the morning. Phoned Zippy and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
+          reviewBody: "Had a blowout on the M8 near Purley Way at 6 in the morning. Phoned Your Mobile Tyres and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
           datePublished: "2026-07-26",
         },
         {
@@ -125,7 +125,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Pauline O'Donnell" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Third time using Zippy now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
+          reviewBody: "Third time using Your Mobile Tyres now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
           datePublished: "2026-05-22",
         },
       ],
@@ -159,10 +159,10 @@ export default function ContactPage() {
       </script>
 
       {/* Hero */}
-      <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="relative w-full bg-zinc-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80"
             alt="Tyre fitting workshop"
             className="w-full h-full object-cover"
           />
@@ -192,9 +192,9 @@ export default function ContactPage() {
             {contactCards.map((card) => (
               <div
                 key={card.title}
-                className="bg-white rounded-xl border border-gray-100 p-6 md:p-7 hover:shadow-lg transition-shadow"
+                className="bg-white rounded-2xl border border-gray-100 p-6 md:p-7 hover:shadow-lg transition-shadow"
               >
-                <div className="w-11 h-11 flex items-center justify-center bg-blue-600 text-white rounded-xl mb-4">
+                <div className="w-11 h-11 flex items-center justify-center bg-indigo-600 text-white rounded-2xl mb-4">
                   <i className={`${card.icon} text-white text-lg`}></i>
                 </div>
                 <h3 className="text-base font-bold text-gray-900 mb-3">{card.title}</h3>
@@ -206,7 +206,7 @@ export default function ContactPage() {
                 {card.action && (
                   <a
                     href={card.action}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
                   >
                     {card.actionText}
                     <i className="ri-arrow-right-line"></i>
@@ -222,19 +222,19 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center mb-12">
-            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-blue-400 mb-3">
+            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-indigo-400 mb-3">
               Our Depot
             </span>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              Visit Us in Brighton
+              Visit Us in Croydon
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto">
-              Our fully equipped depot in Brighton, Brighton. Call ahead or just drop by.
+              Our fully equipped depot in Croydon, Croydon. Call ahead or just drop by.
             </p>
           </div>
 
           <div className="max-w-lg mx-auto">
-            <div className="rounded-xl overflow-hidden border border-gray-100 bg-gray-50">
+            <div className="rounded-2xl overflow-hidden border border-gray-100 bg-gray-50">
               <div className="h-56">
                 <iframe
                   src={location.mapEmbed}
@@ -252,16 +252,16 @@ export default function ContactPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">{location.name}</h3>
                 <div className="flex flex-col gap-1.5 text-sm text-gray-600 mb-5">
                   <div className="flex items-start gap-2">
-                    <i className="ri-map-pin-line text-blue-400 mt-0.5"></i>
+                    <i className="ri-map-pin-line text-indigo-400 mt-0.5"></i>
                     <span>
                       {location.address}<br />{location.city}, {location.postcode}
                     </span>
                   </div>
                   <a
                     href={`tel:${location.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-2 hover:text-blue-600 transition-colors cursor-pointer"
+                    className="flex items-center gap-2 hover:text-indigo-600 transition-colors cursor-pointer"
                   >
-                    <i className="ri-phone-line text-blue-400"></i>
+                    <i className="ri-phone-line text-indigo-400"></i>
                     {location.phone}
                   </a>
                 </div>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                     href={location.mapUrl}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-red-700 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 hover:text-red-700 transition-colors cursor-pointer"
                   >
                     <i className="ri-direction-line"></i>
                     Get Directions
@@ -286,7 +286,7 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-20 bg-stone-50">
         <div className="max-w-3xl mx-auto px-6 md:px-10 text-center">
           {/* Google icon */}
-          <div className="w-14 h-14 flex items-center justify-center bg-white rounded-xl border border-gray-200 mx-auto mb-5 shadow-sm">
+          <div className="w-14 h-14 flex items-center justify-center bg-white rounded-2xl border border-gray-200 mx-auto mb-5 shadow-sm">
             <span className="text-[#4285F4] text-2xl font-bold leading-none font-sans">G</span>
           </div>
 
@@ -311,7 +311,7 @@ export default function ContactPage() {
             href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="inline-flex items-center gap-2.5 bg-[#4285F4] hover:bg-[#3367D6] text-white text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap shadow-sm"
+            className="inline-flex items-center gap-2.5 bg-[#4285F4] hover:bg-[#3367D6] text-white text-sm font-semibold px-7 py-3.5 rounded-2xl transition-colors cursor-pointer whitespace-nowrap shadow-sm"
           >
             <i className="ri-google-fill text-base"></i>
             Leave a Google Review
@@ -319,15 +319,15 @@ export default function ContactPage() {
           </a>
 
           <p className="text-gray-400 text-xs mt-4">
-            It only takes a minute and helps support a local Brighton business.
+            It only takes a minute and helps support a local Croydon business.
           </p>
         </div>
       </section>
 
       {/* Emergency CTA */}
-      <section className="w-full py-14 md:py-20 bg-blue-600 text-white">
+      <section className="w-full py-14 md:py-20 bg-indigo-600 text-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
-          <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-xl mx-auto mb-5">
+          <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-2xl mx-auto mb-5">
             <i className="ri-phone-line text-white text-2xl"></i>
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
@@ -339,11 +339,11 @@ export default function ContactPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="tel:01273 115 098"
-              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-blue-600 text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+              href="tel:020 4634 6185"
+              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-indigo-600 text-sm font-semibold px-7 py-3.5 rounded-2xl transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              01273 115 098
+              020 4634 6185
             </a>
           </div>
         </div>

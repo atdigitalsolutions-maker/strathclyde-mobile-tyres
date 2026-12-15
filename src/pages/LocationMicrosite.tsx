@@ -14,37 +14,37 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Zippy Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Your Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Zippy Mobile Tyres on 01273 115 098.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Your Mobile Tyres on 020 4634 6185.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
   }, [location]);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
-      <header className="sticky top-0 z-50 bg-slate-900/95 border-b border-slate-800 px-4 py-3">
+    <div className="min-h-screen bg-zinc-950 text-white">
+      <header className="sticky top-0 z-50 bg-zinc-900/95 border-b border-zinc-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            Zippy <span className="text-blue-400">Mobile Tyres</span>
+            Your <span className="text-indigo-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01273 115 098"
-            className="bg-blue-600 text-white hover:bg-blue-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
+            href="tel:020 4634 6185"
+            className="bg-indigo-600 text-white hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-2xl text-sm sm:text-base"
           >
-            Call 24/7: 01273 115 098
+            Call 24/7: 020 4634 6185
           </a>
         </div>
       </header>
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
-        <span className="inline-block bg-blue-600 text-white/20 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-xl text-xs font-semibold uppercase tracking-wider mb-4">
+        <span className="inline-block bg-indigo-600 text-white/20 text-indigo-300 border border-indigo-400/30 px-3 py-1 rounded-2xl text-xs font-semibold uppercase tracking-wider mb-4">
           {location.region}  {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
-          <span className="text-blue-400">{location.name}</span>
+          <span className="text-indigo-400">{location.name}</span>
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg mb-8">
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
@@ -54,14 +54,14 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01273 115 098"
-            className="bg-blue-600 text-white hover:bg-blue-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
+            href="tel:020 4634 6185"
+            className="bg-indigo-600 text-white hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl text-lg"
           >
-            Call Now: 01273 115 098
+            Call Now: 020 4634 6185
           </a>
           <Link
             to="/#quote"
-            className="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-8 py-4 rounded-xl text-lg border border-gray-700"
+            className="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-8 py-4 rounded-2xl text-lg border border-gray-700"
           >
             Get a Fast Online Quote
           </Link>
@@ -89,7 +89,7 @@ export default function LocationMicrosite() {
         ].map((service) => (
           <div
             key={service.title}
-            className="bg-slate-900 border border-slate-800 p-6 rounded-xl"
+            className="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl"
           >
             <h2 className="font-bold text-lg mb-2 text-white">{service.title}</h2>
             <p className="text-gray-400 text-sm">{service.desc}</p>
@@ -97,7 +97,7 @@ export default function LocationMicrosite() {
         ))}
       </section>
 
-      <section className="max-w-6xl mx-auto px-4 py-12 border-t border-slate-800">
+      <section className="max-w-6xl mx-auto px-4 py-12 border-t border-zinc-800">
         <h3 className="text-xl font-bold mb-4">
           Nearby {location.region} Mobile Tyre Microsites
         </h3>
@@ -106,7 +106,7 @@ export default function LocationMicrosite() {
             <Link
               key={item.slug}
               to={`/mobile-tyre-fitting-${item.slug}`}
-              className="bg-slate-900 hover:bg-gray-800 border border-slate-800 px-3 py-2 rounded-xl text-sm text-gray-300 hover:text-white transition"
+              className="bg-zinc-900 hover:bg-gray-800 border border-zinc-800 px-3 py-2 rounded-2xl text-sm text-gray-300 hover:text-white transition"
             >
               Mobile Tyres {item.name}
             </Link>
@@ -114,10 +114,10 @@ export default function LocationMicrosite() {
         </div>
       </section>
 
-      <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
+      <footer className="border-t border-zinc-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          (c) {new Date().getFullYear()} Zippy Mobile Tyres {" "}
-          zippymobiletyres.co.uk  24/7 Dispatch: 01273 115 098
+          (c) {new Date().getFullYear()} Your Mobile Tyres {" "}
+          yourmobiletyres.co.uk  24/7 Dispatch: 020 4634 6185
         </p>
       </footer>
     </div>

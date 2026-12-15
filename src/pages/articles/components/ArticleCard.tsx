@@ -15,20 +15,20 @@ const categoryColors: Record<string, string> = {
 
 export default function ArticleCard({ article }: ArticleCardProps) {
   return (
-    <article className="group bg-white rounded-xl overflow-hidden border border-gray-100 hover:border-red-200 transition-all duration-300 hover:-translate-y-1 flex flex-col">
+    <article className="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-red-200 transition-all duration-300 hover:-translate-y-1 flex flex-col">
       <Link to={`/articles/${article.slug}`} className="block overflow-hidden">
         <div className="w-full h-48 overflow-hidden">
           <img
             src={article.image}
             alt={article.title}
-            title={`${article.title} - Zippy Mobile Tyres`}
+            title={`${article.title} - Your Mobile Tyres`}
             className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
           />
         </div>
       </Link>
       <div className="p-5 flex flex-col flex-1">
         <div className="flex items-center gap-3 mb-3">
-          <span className={`text-xs font-semibold px-2.5 py-1 rounded-xl whitespace-nowrap ${categoryColors[article.category] ?? "bg-gray-100 text-gray-700"}`}>
+          <span className={`text-xs font-semibold px-2.5 py-1 rounded-2xl whitespace-nowrap ${categoryColors[article.category] ?? "bg-gray-100 text-gray-700"}`}>
             {article.category}
           </span>
           <span className="text-xs text-gray-400 whitespace-nowrap flex items-center gap-1">
@@ -37,7 +37,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           </span>
         </div>
         <Link to={`/articles/${article.slug}`}>
-          <h2 className="text-sm font-bold text-gray-900 leading-snug mb-2 group-hover:text-blue-600 transition-colors line-clamp-2">
+          <h2 className="text-sm font-bold text-gray-900 leading-snug mb-2 group-hover:text-indigo-600 transition-colors line-clamp-2">
             {article.title}
           </h2>
         </Link>
@@ -50,7 +50,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
           </span>
           <Link
             to={`/articles/${article.slug}`}
-            className="text-xs font-semibold text-blue-600 hover:text-red-700 flex items-center gap-1 whitespace-nowrap cursor-pointer"
+            className="text-xs font-semibold text-indigo-600 hover:text-red-700 flex items-center gap-1 whitespace-nowrap cursor-pointer"
           >
             Read more <i className="ri-arrow-right-line"></i>
           </Link>

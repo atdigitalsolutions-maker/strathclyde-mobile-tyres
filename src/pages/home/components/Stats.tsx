@@ -7,12 +7,12 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section className="w-full bg-slate-950 py-14">
+    <section className="w-full bg-zinc-950 py-14">
       <div className="max-w-7xl mx-auto px-6 md:px-10 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
         {stats.map((stat) => (
           <div key={stat.label} className="flex flex-col items-center text-center gap-2">
             <div className="w-10 h-10 flex items-center justify-center">
-              <i className={`${stat.icon} text-blue-400 text-2xl`}></i>
+              <i className={`${stat.icon} text-indigo-400 text-2xl`}></i>
             </div>
             <span className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
               {stat.value}

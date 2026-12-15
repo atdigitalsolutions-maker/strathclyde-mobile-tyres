@@ -1,18 +1,18 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.zippymobiletyres.co.uk").replace(
+const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.yourmobiletyres.co.uk").replace(
   /\/+$/,
   ""
 );
 
 const HOME = {
   title:
-    "Zippy Mobile Tyres Brighton | Mobile Tyre Fitting & 24/7 Emergency Service",
+    "Your Mobile Tyres Croydon | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Zippy Mobile Tyres provides professional mobile tyre fitting across Brighton, Worthing, Worthing, Worthing and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 01273 115 098.",
+    "Your Mobile Tyres provides professional mobile tyre fitting across Croydon, Purley, Purley, Purley and Central Sussex. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 020 4634 6185.",
   keywords:
-    "mobile tyre fitting Brighton, Brighton mobile tyres, tyre fitting at home Brighton, emergency tyre fitting Brighton, 24 hour tyre fitting Brighton, mobile tyre fitting Sussex, puncture repair Brighton, mobile tyre fitting Worthing, mobile tyre fitting Worthing",
+    "mobile tyre fitting Croydon, Croydon mobile tyres, tyre fitting at home Croydon, emergency tyre fitting Croydon, 24 hour tyre fitting Croydon, mobile tyre fitting Sussex, puncture repair Croydon, mobile tyre fitting Purley, mobile tyre fitting Purley",
 };
 
 interface SeoData {
@@ -33,9 +33,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/articles") {
     return {
-      title: "Mobile Tyre Fitting Articles & Guides | Zippy Mobile Tyres",
+      title: "Mobile Tyre Fitting Articles & Guides | Your Mobile Tyres",
       description:
-        "Expert guides, tips, and local tyre fitting information from Zippy Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+        "Expert guides, tips, and local tyre fitting information from Your Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       keywords:
         "mobile tyre fitting articles, tyre guides, tyre tips UK, tyre safety, mobile tyre fitting advice",
       canonical: `${SITE_URL}/articles`,
@@ -49,7 +49,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     const article = articles.find((a) => a.slug === articleMatch[1]);
     if (article) {
       return {
-        title: `${article.title} | Zippy Mobile Tyres`,
+        title: `${article.title} | Your Mobile Tyres`,
         description: article.metaDescription,
         keywords: article.keywords.join(", "),
         canonical: `${SITE_URL}/articles/${article.slug}`,
@@ -61,11 +61,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/areas") {
     return {
-      title: "Mobile Tyre Fitting Coverage Areas | Zippy Mobile Tyres",
+      title: "Mobile Tyre Fitting Coverage Areas | Your Mobile Tyres",
       description:
-        "Discover all areas covered by Zippy Mobile Tyres across Brighton and Central Sussex. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Your Mobile Tyres across Croydon and Central Sussex. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Brighton tyre coverage, mobile tyre fitting Central Sussex, tyre fitting Worthing, tyre fitting Worthing",
+        "mobile tyre fitting areas, Croydon tyre coverage, mobile tyre fitting Central Sussex, tyre fitting Purley, tyre fitting Purley",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -89,11 +89,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/locations") {
     return {
-      title: "Our Brighton Depot | Zippy Mobile Tyres",
+      title: "Our Croydon Depot | Your Mobile Tyres",
       description:
-        "Visit Zippy Mobile Tyres at our Brighton depot on 24/7 Mobile Service  -  Brighton & Sussex. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Your Mobile Tyres at our Croydon depot on 24/7 Mobile Service  -  Croydon, South London & Surrey. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
-        "tyre fitting Brighton depot, tyre shop Brighton, Zippy Mobile Tyres location, Brighton tyre centre",
+        "tyre fitting Croydon depot, tyre shop Croydon, Your Mobile Tyres location, Croydon tyre centre",
       canonical: `${SITE_URL}/locations`,
       ogType: "website",
     };
@@ -101,11 +101,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/contact") {
     return {
-      title: "Contact Zippy Mobile Tyres | Brighton Mobile Tyre Fitting",
+      title: "Contact Your Mobile Tyres | Croydon Mobile Tyre Fitting",
       description:
-        "Contact Zippy Mobile Tyres for mobile tyre fitting in Brighton. Call 01273 115 098 for quotes, bookings and 24/7 emergency service across Central Sussex.",
+        "Contact Your Mobile Tyres for mobile tyre fitting in Croydon. Call 020 4634 6185 for quotes, bookings and 24/7 emergency service across Central Sussex.",
       keywords:
-        "contact Zippy Mobile Tyres, mobile tyre fitting Brighton contact, tyre fitting quote Brighton",
+        "contact Your Mobile Tyres, mobile tyre fitting Croydon contact, tyre fitting quote Croydon",
       canonical: `${SITE_URL}/contact`,
       ogType: "website",
     };
