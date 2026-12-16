@@ -1,24 +1,24 @@
 const areas = [
-  "Croydon City Centre",
-  "Purley",
-  "Bromley",
-  "Sutton",
-  "Mitcham",
-  "Thornton Heath",
-  "Caterham",
-  "Coulsdon",
-  "Beckenham",
-  "Orpington",
-  "Wallington",
-  "Carshalton",
-  "Morden",
-  "Streatham",
-  "Crystal Palace",
-  "Selsdon",
-  "Sanderstead",
-  "Shirley",
-  "Addiscombe",
-  "Redhill",
+  "Glasgow City Centre",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
+  "Paisley",
 ];
 
 export default function Coverage() {
@@ -29,7 +29,7 @@ export default function Coverage() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80')",
+            "url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80')",
         }}
       />
       <div className="absolute inset-0 bg-zinc-950/80" />
@@ -44,18 +44,18 @@ export default function Coverage() {
             <h2 className="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               We Cover
               <br />
-              <span className="text-indigo-300">Croydon, South London &amp; Surrey.</span>
+              <span className="text-sky-300">Glasgow &amp; Strathclyde.</span>
             </h2>
             <p className="text-white/60 text-base leading-relaxed mb-10 max-w-md">
-              With our Croydon depot and mobile units across the South London & Surrey, we serve Greater Croydon
+              With our Glasgow depot and mobile units across the Strathclyde & Lanarkshire, we serve Greater Glasgow
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:020 4634 6185"
-              className="inline-flex items-center gap-3 bg-indigo-600 text-white hover:bg-indigo-500 transition-colors text-white font-semibold px-8 py-4 rounded-2xl cursor-pointer whitespace-nowrap"
+              href="tel:0141 000 0000"
+              className="inline-flex items-center gap-3 bg-sky-600 text-white hover:bg-sky-500 transition-colors text-white font-semibold px-8 py-4 rounded-2xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 020 4634 6185
+              Call 0141 000 0000
             </a>
           </div>
 
@@ -68,12 +68,12 @@ export default function Coverage() {
               {areas.map((area) => (
                 <span
                   key={area}
-                  className="bg-white/10 hover:bg-indigo-600 text-white/80 transition-colors text-white/80 text-sm font-medium px-4 py-2 rounded-2xl cursor-default"
+                  className="bg-white/10 hover:bg-sky-600 text-white/80 transition-colors text-white/80 text-sm font-medium px-4 py-2 rounded-2xl cursor-default"
                 >
                   {area}
                 </span>
               ))}
-              <span className="bg-indigo-600 text-white/30 border border-indigo-400/40 text-red-300 text-sm font-semibold px-4 py-2 rounded-2xl">
+              <span className="bg-sky-600 text-white/30 border border-sky-400/40 text-red-300 text-sm font-semibold px-4 py-2 rounded-2xl">
                 + many more
               </span>
             </div>

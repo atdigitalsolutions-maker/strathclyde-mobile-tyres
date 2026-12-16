@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export default function TermsPage() {
   useEffect(() => {
-    document.title = "Terms of Service | Your Mobile Tyres";
+    document.title = "Terms of Service | Strathclyde Mobile Tyres";
     window.scrollTo(0, 0);
   }, []);
 
@@ -11,14 +11,14 @@ export default function TermsPage() {
     <div className="min-h-screen bg-gray-50 text-gray-900">
       <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
-          <Link to="/" className="font-extrabold text-xl">Your <span className="text-indigo-400">Mobile Tyres</span></Link>
-          <a href="tel:02046346185" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 020 4634 6185</a>
+          <Link to="/" className="font-extrabold text-xl">Strathclyde <span className="text-sky-400">Mobile Tyres</span></Link>
+          <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 000 0000</a>
         </div>
       </header>
       <main className="max-w-4xl mx-auto px-4 py-12">
         <div className="bg-white border border-gray-200 rounded-xl p-6 sm:p-10 shadow-sm space-y-6">
           <h1 className="text-3xl font-extrabold">Terms of Service</h1>
-          <p className="text-sm text-gray-500">Last updated: 2026 | Your Mobile Tyres (yourmobiletyres.co.uk)</p>
+          <p className="text-sm text-gray-500">Last updated: 2026 | Strathclyde Mobile Tyres (strathclydemobiletyres.co.uk)</p>
           <h2 className="text-xl font-bold">1. Mobile Fitting &amp; Safe Working Location</h2>
           <p className="text-gray-700 text-sm leading-relaxed">
             Customers must ensure the vehicle is parked on a reasonably level, safe surface with sufficient clearance around the affected wheel(s). On high-speed roads or narrow verges, our technician may require the vehicle to be moved to the nearest safe lay-by or exit before jacking commences.

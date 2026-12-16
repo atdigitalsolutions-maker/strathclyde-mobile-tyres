@@ -1,18 +1,18 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.yourmobiletyres.co.uk").replace(
+const SITE_URL = (import.meta.env.VITE_SITE_URL ?? "https://www.strathclydemobiletyres.co.uk").replace(
   /\/+$/,
   ""
 );
 
 const HOME = {
   title:
-    "Your Mobile Tyres Croydon | Mobile Tyre Fitting & 24/7 Emergency Service",
+    "Strathclyde Mobile Tyres Glasgow | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Your Mobile Tyres provides professional mobile tyre fitting across Croydon, Purley, Purley, Purley and South London & Surrey. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 020 4634 6185.",
+    "Strathclyde Mobile Tyres provides professional mobile tyre fitting across Glasgow, Paisley, Paisley, Paisley and Strathclyde & Lanarkshire. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0141 000 0000.",
   keywords:
-    "mobile tyre fitting Croydon, Croydon mobile tyres, tyre fitting at home Croydon, emergency tyre fitting Croydon, 24 hour tyre fitting Croydon, mobile tyre fitting Surrey, puncture repair Croydon, mobile tyre fitting Purley, mobile tyre fitting Purley",
+    "mobile tyre fitting Glasgow, Glasgow mobile tyres, tyre fitting at home Glasgow, emergency tyre fitting Glasgow, 24 hour tyre fitting Glasgow, mobile tyre fitting Lanarkshire, puncture repair Glasgow, mobile tyre fitting Paisley, mobile tyre fitting Paisley",
 };
 
 interface SeoData {
@@ -33,9 +33,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/articles") {
     return {
-      title: "Mobile Tyre Fitting Articles & Guides | Your Mobile Tyres",
+      title: "Mobile Tyre Fitting Articles & Guides | Strathclyde Mobile Tyres",
       description:
-        "Expert guides, tips, and local tyre fitting information from Your Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+        "Expert guides, tips, and local tyre fitting information from Strathclyde Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       keywords:
         "mobile tyre fitting articles, tyre guides, tyre tips UK, tyre safety, mobile tyre fitting advice",
       canonical: `${SITE_URL}/articles`,
@@ -49,7 +49,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     const article = articles.find((a) => a.slug === articleMatch[1]);
     if (article) {
       return {
-        title: `${article.title} | Your Mobile Tyres`,
+        title: `${article.title} | Strathclyde Mobile Tyres`,
         description: article.metaDescription,
         keywords: article.keywords.join(", "),
         canonical: `${SITE_URL}/articles/${article.slug}`,
@@ -61,11 +61,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/areas") {
     return {
-      title: "Mobile Tyre Fitting Coverage Areas | Your Mobile Tyres",
+      title: "Mobile Tyre Fitting Coverage Areas | Strathclyde Mobile Tyres",
       description:
-        "Discover all areas covered by Your Mobile Tyres across Croydon and South London & Surrey. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by Strathclyde Mobile Tyres across Glasgow and Strathclyde & Lanarkshire. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Croydon tyre coverage, mobile tyre fitting South London & Surrey, tyre fitting Purley, tyre fitting Purley",
+        "mobile tyre fitting areas, Glasgow tyre coverage, mobile tyre fitting Strathclyde & Lanarkshire, tyre fitting Paisley, tyre fitting Paisley",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -89,11 +89,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/locations") {
     return {
-      title: "Our Croydon Depot | Your Mobile Tyres",
+      title: "Our Glasgow Depot | Strathclyde Mobile Tyres",
       description:
-        "Visit Your Mobile Tyres at our Croydon depot on 24/7 Mobile Service  -  Croydon, South London & Surrey. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Strathclyde Mobile Tyres at our Glasgow depot on 24/7 Mobile Service  -  Glasgow & Strathclyde. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
-        "tyre fitting Croydon depot, tyre shop Croydon, Your Mobile Tyres location, Croydon tyre centre",
+        "tyre fitting Glasgow depot, tyre shop Glasgow, Strathclyde Mobile Tyres location, Glasgow tyre centre",
       canonical: `${SITE_URL}/locations`,
       ogType: "website",
     };
@@ -101,11 +101,11 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
 
   if (path === "/contact") {
     return {
-      title: "Contact Your Mobile Tyres | Croydon Mobile Tyre Fitting",
+      title: "Contact Strathclyde Mobile Tyres | Glasgow Mobile Tyre Fitting",
       description:
-        "Contact Your Mobile Tyres for mobile tyre fitting in Croydon. Call 020 4634 6185 for quotes, bookings and 24/7 emergency service across South London & Surrey.",
+        "Contact Strathclyde Mobile Tyres for mobile tyre fitting in Glasgow. Call 0141 000 0000 for quotes, bookings and 24/7 emergency service across Strathclyde & Lanarkshire.",
       keywords:
-        "contact Your Mobile Tyres, mobile tyre fitting Croydon contact, tyre fitting quote Croydon",
+        "contact Strathclyde Mobile Tyres, mobile tyre fitting Glasgow contact, tyre fitting quote Glasgow",
       canonical: `${SITE_URL}/contact`,
       ogType: "website",
     };

@@ -14,9 +14,9 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Your Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Strathclyde Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Your Mobile Tyres on 020 4634 6185.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Strathclyde Mobile Tyres on 0141 000 0000.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -28,9 +28,9 @@ export default function LocationMicrosite() {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "AutoRepair",
-      name: `Your Mobile Tyres - ${location.name}`,
-      url: `https://yourmobiletyres.co.uk/mobile-tyre-fitting-${location.slug}`,
-      telephone: "+442046346185",
+      name: `Strathclyde Mobile Tyres - ${location.name}`,
+      url: `https://strathclydemobiletyres.co.uk/mobile-tyre-fitting-${location.slug}`,
+      telephone: "+441410000000",
       priceRange: "}",
       description: `24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal in ${location.name} (${location.postcodes}) and along ${location.keyRoads}.`,
       areaServed: {
@@ -59,24 +59,24 @@ export default function LocationMicrosite() {
       <header className="sticky top-0 z-50 bg-zinc-900/95 border-b border-zinc-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            Your <span className="text-indigo-400">Mobile Tyres</span>
+            Strathclyde <span className="text-sky-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:020 4634 6185"
-            className="bg-indigo-600 text-white hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-2xl text-sm sm:text-base"
+            href="tel:0141 000 0000"
+            className="bg-sky-600 text-white hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-2xl text-sm sm:text-base"
           >
-            Call 24/7: 020 4634 6185
+            Call 24/7: 0141 000 0000
           </a>
         </div>
       </header>
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
-        <span className="inline-block bg-indigo-600 text-white/20 text-indigo-300 border border-indigo-400/30 px-3 py-1 rounded-2xl text-xs font-semibold uppercase tracking-wider mb-4">
+        <span className="inline-block bg-sky-600 text-white/20 text-sky-300 border border-sky-400/30 px-3 py-1 rounded-2xl text-xs font-semibold uppercase tracking-wider mb-4">
           {location.region}  {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
-          <span className="text-indigo-400">{location.name}</span>
+          <span className="text-sky-400">{location.name}</span>
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg mb-8">
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
@@ -86,10 +86,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:020 4634 6185"
-            className="bg-indigo-600 text-white hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-2xl text-lg"
+            href="tel:0141 000 0000"
+            className="bg-sky-600 text-white hover:bg-sky-500 text-white font-bold px-8 py-4 rounded-2xl text-lg"
           >
-            Call Now: 020 4634 6185
+            Call Now: 0141 000 0000
           </a>
           <Link
             to="/#quote"
@@ -148,8 +148,8 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-zinc-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          (c) {new Date().getFullYear()} Your Mobile Tyres {" "}
-          yourmobiletyres.co.uk  24/7 Dispatch: 020 4634 6185
+          (c) {new Date().getFullYear()} Strathclyde Mobile Tyres {" "}
+          strathclydemobiletyres.co.uk  24/7 Dispatch: 0141 000 0000
         </p>
       </footer>
     </div>

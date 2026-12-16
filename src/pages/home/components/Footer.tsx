@@ -8,12 +8,12 @@ const footerLinks = {
     { label: "Fleet & Commercial", href: "/#services" },
   ],
   Coverage: [
-    { label: "Croydon City Centre", href: "/areas/Croydon-city-centre" },
-    { label: "Purley", href: "/areas/Purley" },
-    { label: "Bromley", href: "/areas/east-kilbride" },
-    { label: "Sutton", href: "/areas/Purley" },
-    { label: "Mitcham", href: "/areas/Purley" },
-    { label: "All Croydon Areas", href: "/areas" },
+    { label: "Glasgow City Centre", href: "/areas/Glasgow-city-centre" },
+    { label: "Paisley", href: "/areas/Paisley" },
+    { label: "Paisley", href: "/areas/east-kilbride" },
+    { label: "Paisley", href: "/areas/Paisley" },
+    { label: "Paisley", href: "/areas/Paisley" },
+    { label: "All Glasgow Areas", href: "/areas" },
   ],
   Company: [
     { label: "Our Locations", href: "/locations" },
@@ -44,15 +44,15 @@ export default function Footer() {
           {/* Left */}
           <div>
             <div className="flex items-center gap-2 mb-5">
-              <div className="w-8 h-8 flex items-center justify-center bg-indigo-600 text-white rounded-2xl">
+              <div className="w-8 h-8 flex items-center justify-center bg-sky-600 text-white rounded-2xl">
                 <i className="ri-car-line text-white text-base"></i>
               </div>
               <span className="text-lg font-bold text-white">
-                Your Mobile Tyres<span className="text-indigo-400">Mobile</span>Tyres
+                Strathclyde Mobile Tyres<span className="text-sky-400">Mobile</span>Tyres
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
-              Professional mobile tyre fitting across Croydon and surrounding areas. We come to you  -  home,
+              Professional mobile tyre fitting across Glasgow and surrounding areas. We come to you  -  home,
               office or roadside. Fast, reliable and fully insured.
             </p>
 
@@ -73,7 +73,7 @@ export default function Footer() {
                     <li key={link.label}>
                       <a
                         href={link.href}
-                        className="text-gray-400 hover:text-indigo-300 text-sm transition-colors cursor-pointer"
+                        className="text-gray-400 hover:text-sky-300 text-sm transition-colors cursor-pointer"
                       >
                         {link.label}
                       </a>
@@ -89,14 +89,14 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Your Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} Strathclyde Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a
                 href="https://www.facebook.com/profile.php?id=61571859642813"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-indigo-300 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-sky-300 transition-colors cursor-pointer"
                 aria-label="Facebook"
               >
                 <i className="ri-facebook-fill"></i>
@@ -105,7 +105,7 @@ export default function Footer() {
                 href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-indigo-300 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-sky-300 transition-colors cursor-pointer"
                 aria-label="Google Maps"
               >
                 <i className="ri-map-pin-fill"></i>

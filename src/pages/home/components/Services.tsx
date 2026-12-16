@@ -2,7 +2,7 @@ const services = [
   {
     title: "Emergency Roadside Fitting",
     description:
-      "Broken down or suffered a blowout? Our rapid-response team reaches you fast  -  wherever you are across Croydon and South London & Surrey.",
+      "Broken down or suffered a blowout? Our rapid-response team reaches you fast  -  wherever you are across Glasgow and Strathclyde & Lanarkshire.",
     icon: "ri-roadster-line",
     features: ["Available 7 days a week", "Rapid response dispatch", "All major roads covered"],
   },
@@ -50,17 +50,17 @@ export default function Services() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div>
-            <span className="inline-block bg-indigo-50 text-indigo-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-2xl mb-4">
+            <span className="inline-block bg-sky-50 text-sky-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-2xl mb-4">
               What We Do
             </span>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
               Mobile Tyre Services
               <br />
-              <span className="text-indigo-400">Across Croydon &amp; South London & Surrey</span>
+              <span className="text-sky-400">Across Glasgow &amp; Strathclyde & Lanarkshire</span>
             </h2>
           </div>
           <p className="text-gray-500 text-base max-w-sm leading-relaxed md:text-right">
-            From emergency call-outs to planned replacements, we cover every tyre need across Greater Croydon.
+            From emergency call-outs to planned replacements, we cover every tyre need across Greater Glasgow.
           </p>
         </div>
 
@@ -69,10 +69,10 @@ export default function Services() {
           {services.map((service) => (
             <div
               key={service.title}
-              className="group bg-gray-50 hover:bg-indigo-600 text-white transition-colors duration-300 rounded-2xl p-7 flex flex-col gap-4 cursor-pointer"
+              className="group bg-gray-50 hover:bg-sky-600 text-white transition-colors duration-300 rounded-2xl p-7 flex flex-col gap-4 cursor-pointer"
             >
               <div className="w-12 h-12 flex items-center justify-center bg-red-100 group-hover:bg-white/20 rounded-2xl transition-colors">
-                <i className={`${service.icon} text-indigo-600 group-hover:text-white text-xl transition-colors`}></i>
+                <i className={`${service.icon} text-sky-600 group-hover:text-white text-xl transition-colors`}></i>
               </div>
               <h3 className="text-lg font-bold text-gray-900 group-hover:text-white transition-colors">
                 {service.title}
@@ -83,7 +83,7 @@ export default function Services() {
               <ul className="flex flex-col gap-1.5 mt-1">
                 {service.features.map((f) => (
                   <li key={f} className="flex items-center gap-2 text-xs text-gray-400 group-hover:text-white/70 transition-colors">
-                    <i className="ri-checkbox-circle-line text-indigo-300 group-hover:text-white/80 transition-colors"></i>
+                    <i className="ri-checkbox-circle-line text-sky-300 group-hover:text-white/80 transition-colors"></i>
                     {f}
                   </li>
                 ))}

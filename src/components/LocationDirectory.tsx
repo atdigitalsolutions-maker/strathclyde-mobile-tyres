@@ -8,16 +8,16 @@ export default function LocationDirectory() {
     <section className="bg-zinc-950 text-white py-16 px-4 border-t border-zinc-800">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center mb-2">
-          Areas We Cover Across Croydon, South London &amp; Surrey ({locationMicrosites.length} Locations)
+          Areas We Cover Across Glasgow &amp; Strathclyde ({locationMicrosites.length} Locations)
         </h2>
         <p className="text-slate-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (020 4634 6185)
+          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (0141 000 0000)
         </p>
-        <div className="mb-12 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4"><div><h3 className="text-lg font-bold text-white">Tyre Safety Guides &amp; Mobile Services</h3><p className="text-zinc-400 text-sm">Read our guides on UK 1.6mm tread law, BSAU159 puncture repairs, run-flats, and locking wheel nut removal.</p></div><Link to="/guides" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-5 py-2.5 rounded-2xl text-sm whitespace-nowrap">Browse Guides &amp; Services</Link></div>
+        <div className="mb-12 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4"><div><h3 className="text-lg font-bold text-white">Tyre Safety Guides &amp; Mobile Services</h3><p className="text-zinc-400 text-sm">Read our guides on UK 1.6mm tread law, BSAU159 puncture repairs, run-flats, and locking wheel nut removal.</p></div><Link to="/guides" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-5 py-2.5 rounded-2xl text-sm whitespace-nowrap">Browse Guides &amp; Services</Link></div>
           <div className="space-y-10">
           {regions.map((region) => (
             <div key={region}>
-              <h3 className="text-lg font-bold text-indigo-400 mb-3 border-b border-zinc-800 pb-2">
+              <h3 className="text-lg font-bold text-sky-400 mb-3 border-b border-zinc-800 pb-2">
                 {region} Mobile Tyre Fitting
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">

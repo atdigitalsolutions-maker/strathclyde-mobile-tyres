@@ -38,14 +38,14 @@ export default function ArticlePage() {
       <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">
-            Your <span className="text-indigo-400">Mobile Tyres</span>
+            Strathclyde <span className="text-sky-400">Mobile Tyres</span>
           </Link>
           <div className="flex items-center gap-4">
             <Link to="/guides" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
               All Guides
             </Link>
-            <a href="tel:02046346185" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
-              Call 24/7: 020 4634 6185
+            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
+              Call 24/7: 0141 000 0000
             </a>
           </div>
         </div>
@@ -53,20 +53,20 @@ export default function ArticlePage() {
 
       <article className="max-w-4xl mx-auto px-4 py-12">
         <nav className="text-xs text-gray-500 mb-6 flex items-center gap-2">
-          <Link to="/" className="text-indigo-600 hover:text-indigo-500">Home</Link>
+          <Link to="/" className="text-sky-600 hover:text-indigo-500">Home</Link>
           <span>/</span>
-          <Link to="/guides" className="text-indigo-600 hover:text-indigo-500">Guides &amp; Services</Link>
+          <Link to="/guides" className="text-sky-600 hover:text-indigo-500">Guides &amp; Services</Link>
           <span>/</span>
           <span className="text-gray-800 font-medium">{article.category}</span>
         </nav>
 
-        <span className="inline-block bg-indigo-50 text-indigo-600 text-xs font-bold px-3 py-1 rounded-full mb-4">
+        <span className="inline-block bg-sky-50 text-sky-600 text-xs font-bold px-3 py-1 rounded-full mb-4">
           {article.category} | {article.readTime}
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-4">
           {article.title}
         </h1>
-        <p className="text-lg text-gray-600 mb-8 border-l-4 border-indigo-600 pl-4">
+        <p className="text-lg text-gray-600 mb-8 border-l-4 border-sky-600 pl-4">
           {article.summary}
         </p>
 
@@ -92,19 +92,19 @@ export default function ArticlePage() {
         </div>
 
         <div className="bg-zinc-950 text-white rounded-xl p-8 text-center mb-12">
-          <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Croydon, South London & Surrey?</h2>
+          <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Glasgow & Strathclyde?</h2>
           <p className="text-gray-300 text-sm mb-6 max-w-xl mx-auto">
             Our mobile fitting vans arrive in 45-60 minutes with car, EV, run-flat, and commercial van tyres ready to fit on-site.
           </p>
-          <a href="tel:02046346185" className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3.5 rounded-xl text-base">
-            Call Dispatch Now: 020 4634 6185
+          <a href="tel:0141 000 0000" className="inline-block bg-sky-600 hover:bg-sky-500 text-white font-bold px-8 py-3.5 rounded-xl text-base">
+            Call Dispatch Now: 0141 000 0000
           </a>
         </div>
 
         <div className="grid sm:grid-cols-3 gap-4 mb-10">
           {relatedArticles.map((rel) => (
-            <Link key={rel.slug} to={/guides/ + rel.slug} className="bg-white border border-gray-200 rounded-xl p-5 hover:border-indigo-500 transition">
-              <span className="text-xs font-bold text-indigo-600 hover:text-indigo-500 block mb-1">{rel.category}</span>
+            <Link key={rel.slug} to={/guides/ + rel.slug} className="bg-white border border-gray-200 rounded-xl p-5 hover:border-sky-500 transition">
+              <span className="text-xs font-bold text-sky-600 hover:text-indigo-500 block mb-1">{rel.category}</span>
               <h3 className="font-bold text-sm text-gray-900">{rel.title}</h3>
             </Link>
           ))}
@@ -114,7 +114,7 @@ export default function ArticlePage() {
           <h3 className="font-bold text-base mb-3">Popular Mobile Tyre Fitting Areas</h3>
           <div className="flex flex-wrap gap-2">
             {localHubs.map((loc) => (
-              <Link key={loc.slug} to={/mobile-tyre-fitting- + loc.slug} className="text-xs bg-gray-100 hover:bg-indigo-50 text-gray-700 px-3 py-1.5 rounded-full font-medium">
+              <Link key={loc.slug} to={/mobile-tyre-fitting- + loc.slug} className="text-xs bg-gray-100 hover:bg-sky-50 text-gray-700 px-3 py-1.5 rounded-full font-medium">
                 Mobile Tyres {loc.name}
               </Link>
             ))}

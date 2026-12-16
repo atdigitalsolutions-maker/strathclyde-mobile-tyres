@@ -17,12 +17,12 @@ export default function TyreCalculatorPage() {
   const [hasBulge, setHasBulge] = useState(false);
 
   useEffect(() => {
-    document.title = "Free Tyre Size & Legal Tread Depth Calculator | Your Mobile Tyres";
+    document.title = "Free Tyre Size & Legal Tread Depth Calculator | Strathclyde Mobile Tyres";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
       meta.setAttribute(
         "content",
-        "Compare tyre sizes, rolling diameter, and speedometer variance, or check your tyre tread depth against the 1.6mm legal minimum. Free tool by Your Mobile Tyres."
+        "Compare tyre sizes, rolling diameter, and speedometer variance, or check your tyre tread depth against the 1.6mm legal minimum. Free tool by Strathclyde Mobile Tyres."
       );
     }
 
@@ -34,8 +34,8 @@ export default function TyreCalculatorPage() {
     script.text = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      name: "Your Mobile Tyres Tyre Size & Tread Depth Calculator",
-      url: "https://yourmobiletyres.co.uk/tools/tyre-size-calculator",
+      name: "Strathclyde Mobile Tyres Tyre Size & Tread Depth Calculator",
+      url: "https://strathclydemobiletyres.co.uk/tools/tyre-size-calculator",
       applicationCategory: "UtilitiesApplication",
       operatingSystem: "All",
       offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" }
@@ -67,7 +67,7 @@ export default function TyreCalculatorPage() {
       <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">
-            Your <span className="text-indigo-400">Mobile Tyres</span>
+            Strathclyde <span className="text-sky-400">Mobile Tyres</span>
           </Link>
           <div className="flex items-center gap-4">
             <Link to="/guides" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
@@ -76,8 +76,8 @@ export default function TyreCalculatorPage() {
             <Link to="/areas" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
               100 Areas
             </Link>
-            <a href="tel:02046346185" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
-              Call 24/7: 020 4634 6185
+            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
+              Call 24/7: 0141 000 0000
             </a>
           </div>
         </div>
@@ -85,14 +85,14 @@ export default function TyreCalculatorPage() {
 
       <section className="bg-zinc-950 text-white py-14 px-4">
         <div className="max-w-6xl mx-auto">
-          <span className="inline-block bg-indigo-50 text-indigo-600 text-xs font-bold px-3 py-1 rounded-full mb-4">
+          <span className="inline-block bg-sky-50 text-sky-600 text-xs font-bold px-3 py-1 rounded-full mb-4">
             Free Interactive Motorist Tool
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold mb-4">
             Tyre Size Comparison &amp; Tread Depth Calculator
           </h1>
           <p className="text-gray-300 max-w-2xl text-base sm:text-lg">
-            Check rolling diameter and speedometer accuracy when changing wheel or tyre sizes, and test whether your tread depth meets the strict 1.6mm legal minimum in Croydon, South London & Surrey.
+            Check rolling diameter and speedometer accuracy when changing wheel or tyre sizes, and test whether your tread depth meets the strict 1.6mm legal minimum in Glasgow & Strathclyde.
           </p>
         </div>
       </section>
@@ -202,7 +202,7 @@ export default function TyreCalculatorPage() {
 
           <p className="text-xs text-gray-500">
             Circumference change: {circ1.toFixed(0)} mm vs {circ2.toFixed(0)} mm. Always match or exceed your vehicle's factory Load Index and Speed Rating.{" "}
-            <Link to="/guides/reading-tyre-sidewall-sizes" className="text-indigo-600 hover:text-indigo-500 font-semibold">
+            <Link to="/guides/reading-tyre-sidewall-sizes" className="text-sky-600 hover:text-indigo-500 font-semibold">
               Learn how to read sidewall markings -&gt;
             </Link>
           </p>
@@ -267,23 +267,23 @@ export default function TyreCalculatorPage() {
             </h3>
             <p className="text-sm mb-4">
               {isIllegal
-                ? "Driving with tread below 1.6mm or a sidewall bulge is an immediate MOT failure and carries a fine of up to GBP 2,500 and 3 penalty points per illegal tyre. Call Your Mobile Tyres on 020 4634 6185 for fast mobile fitting."
+                ? "Driving with tread below 1.6mm or a sidewall bulge is an immediate MOT failure and carries a fine of up to GBP 2,500 and 3 penalty points per illegal tyre. Call Strathclyde Mobile Tyres on 0141 000 0000 for fast mobile fitting."
                 : isAdvisory
                 ? "Your tread is above the 1.6mm legal minimum, but wet stopping distances increase sharply below 3.0mm. Book a convenient mobile replacement before wet weather."
                 : "Your tread depth is comfortably above the 1.6mm legal minimum. Continue checking tyre pressures monthly."}
             </p>
             <a
-              href="tel:02046346185"
-              className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-6 py-3 rounded-xl text-sm"
+              href="tel:0141 000 0000"
+              className="inline-block bg-sky-600 hover:bg-sky-500 text-white font-bold px-6 py-3 rounded-xl text-sm"
             >
-              Book Mobile Tyre Fitting: 020 4634 6185
+              Book Mobile Tyre Fitting: 0141 000 0000
             </a>
           </div>
         </section>
 
         {/* INTERNAL LINKS TO GUIDES & LOCAL AREAS */}
         <section className="bg-white border border-gray-200 rounded-xl p-6">
-          <h3 className="font-bold text-base mb-3">24/7 Mobile Tyre Fitting Across Croydon, South London & Surrey</h3>
+          <h3 className="font-bold text-base mb-3">24/7 Mobile Tyre Fitting Across Glasgow & Strathclyde</h3>
           <div className="flex flex-wrap gap-2">
             {locationMicrosites.slice(0, 14).map((loc) => (
               <Link

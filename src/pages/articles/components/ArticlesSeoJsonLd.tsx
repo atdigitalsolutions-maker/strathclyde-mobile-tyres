@@ -1,16 +1,16 @@
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.yourmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.strathclydemobiletyres.co.uk";
 
 const articlesListSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "name": "Mobile Tyre Fitting Articles &amp; Guides | Your Mobile Tyres",
-      "description": "Expert guides, tips, and local tyre fitting information from Your Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+      "name": "Mobile Tyre Fitting Articles &amp; Guides | Strathclyde Mobile Tyres",
+      "description": "Expert guides, tips, and local tyre fitting information from Strathclyde Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
       "url": `${SITE_URL}/articles`,
       "publisher": {
         "@type": "Organization",
-        "name": "Your Mobile Tyres",
+        "name": "Strathclyde Mobile Tyres",
         "url": SITE_URL
       }
     },

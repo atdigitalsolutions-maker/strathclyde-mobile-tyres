@@ -48,7 +48,7 @@ export default function Pricing() {
     <section id="pricing" className="w-full bg-white py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="text-center mb-14">
-          <span className="inline-block bg-indigo-50 text-indigo-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-2xl mb-4">
+          <span className="inline-block bg-sky-50 text-sky-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-2xl mb-4">
             Pricing
           </span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
@@ -65,7 +65,7 @@ export default function Pricing() {
               key={plan.title}
               className={`rounded-2xl p-8 flex flex-col gap-5 relative ${
                 plan.highlight
-                  ? "bg-indigo-600 text-white text-white"
+                  ? "bg-sky-600 text-white text-white"
                   : "bg-stone-50 text-gray-900"
               }`}
             >
@@ -94,7 +94,7 @@ export default function Pricing() {
               <ul className="flex flex-col gap-2.5 flex-1">
                 {plan.features.map((f) => (
                   <li key={f} className={`flex items-center gap-2.5 text-sm ${plan.highlight ? "text-white/85" : "text-gray-600"}`}>
-                    <i className={`ri-checkbox-circle-line flex-shrink-0 ${plan.highlight ? "text-white" : "text-indigo-400"}`}></i>
+                    <i className={`ri-checkbox-circle-line flex-shrink-0 ${plan.highlight ? "text-white" : "text-sky-400"}`}></i>
                     {f}
                   </li>
                 ))}
@@ -108,8 +108,8 @@ export default function Pricing() {
                 }}
                 className={`w-full text-center font-semibold text-sm py-3.5 rounded-2xl cursor-pointer whitespace-nowrap transition-colors ${
                   plan.highlight
-                    ? "bg-white text-indigo-600 hover:bg-indigo-50"
-                    : "bg-indigo-600 text-white text-white hover:bg-indigo-500"
+                    ? "bg-white text-sky-600 hover:bg-sky-50"
+                    : "bg-sky-600 text-white text-white hover:bg-sky-500"
                 }`}
               >
                 Book Now

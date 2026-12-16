@@ -32,14 +32,14 @@ export default function ArticlesPage() {
       <section className="relative w-full bg-zinc-950 pt-32 pb-16 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80"
             alt="Mobile tyre fitting articles and guides"
             className="w-full h-full object-cover object-top"
           />
         </div>
         <div className="relative max-w-7xl mx-auto px-6 md:px-10 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <Link to="/" className="text-gray-400 hover:text-indigo-300 text-sm transition-colors">Home</Link>
+            <Link to="/" className="text-gray-400 hover:text-sky-300 text-sm transition-colors">Home</Link>
             <i className="ri-arrow-right-s-line text-gray-600 text-sm"></i>
             <span className="text-gray-300 text-sm">Articles</span>
           </div>
@@ -47,7 +47,7 @@ export default function ArticlesPage() {
             Tyre Tips, Guides &amp;<br className="hidden md:block" /> Local Fitting Advice
           </h1>
           <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">
-            Expert advice on mobile tyre fitting across Croydon and South London & Surrey, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
+            Expert advice on mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
           </p>
         </div>
       </section>
@@ -64,7 +64,7 @@ export default function ArticlesPage() {
                   onClick={() => setActiveCategory(cat)}
                   className={`text-xs font-semibold px-4 py-2 rounded-2xl whitespace-nowrap cursor-pointer transition-all ${
                     activeCategory === cat
-                      ? "bg-indigo-600 text-white text-white"
+                      ? "bg-sky-600 text-white text-white"
                       : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                   }`}
                 >
@@ -112,7 +112,7 @@ export default function ArticlesPage() {
               <p className="text-gray-500 text-sm">No articles found for your search.</p>
               <button
                 onClick={() => { setSearchQuery(""); setActiveCategory("All"); }}
-                className="mt-4 text-xs text-indigo-600 hover:text-red-700 font-semibold cursor-pointer whitespace-nowrap"
+                className="mt-4 text-xs text-sky-600 hover:text-red-700 font-semibold cursor-pointer whitespace-nowrap"
               >
                 Clear filters
               </button>
@@ -122,23 +122,23 @@ export default function ArticlesPage() {
       </main>
 
       {/* CTA Banner */}
-      <section className="w-full bg-indigo-600 text-white py-12">
+      <section className="w-full bg-sky-600 text-white py-12">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Need a Tyre Fitted Today?</h2>
-          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside  -  anywhere in Croydon and South London & Surrey. Same-day service available.</p>
+          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside  -  anywhere in Glasgow and Strathclyde & Lanarkshire. Same-day service available.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               to="/#contact"
-              className="bg-white text-indigo-600 font-bold text-sm px-6 py-3 rounded-2xl hover:bg-indigo-50 transition-colors whitespace-nowrap cursor-pointer"
+              className="bg-white text-sky-600 font-bold text-sm px-6 py-3 rounded-2xl hover:bg-sky-50 transition-colors whitespace-nowrap cursor-pointer"
             >
               Book a Fitting
             </Link>
             <a
-              href="tel:020 4634 6185"
-              className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-2xl hover:bg-indigo-500 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
+              href="tel:0141 000 0000"
+              className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-2xl hover:bg-sky-500 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line"></i>
-              020 4634 6185
+              0141 000 0000
             </a>
           </div>
         </div>
