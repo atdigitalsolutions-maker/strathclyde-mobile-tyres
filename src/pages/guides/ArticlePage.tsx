@@ -35,16 +35,16 @@ export default function ArticlePage() {
     <div className="min-h-screen bg-gray-50 text-gray-900">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-zinc-800">
+      <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">
             Your <span className="text-indigo-400">Mobile Tyres</span>
           </Link>
           <div className="flex items-center gap-4">
-            <Link to="/guides" className="text-sm text-zinc-300 hover:text-white hidden sm:inline">
+            <Link to="/guides" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
               All Guides
             </Link>
-            <a href="tel:02046346185" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-2xl text-sm">
+            <a href="tel:02046346185" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
               Call 24/7: 020 4634 6185
             </a>
           </div>
@@ -53,15 +53,15 @@ export default function ArticlePage() {
 
       <article className="max-w-4xl mx-auto px-4 py-12">
         <nav className="text-xs text-gray-500 mb-6 flex items-center gap-2">
-          <Link to="/" className="hover:text-indigo-600">Home</Link>
+          <Link to="/" className="text-indigo-600 hover:text-indigo-500">Home</Link>
           <span>/</span>
-          <Link to="/guides" className="hover:text-indigo-600">Guides &amp; Services</Link>
+          <Link to="/guides" className="text-indigo-600 hover:text-indigo-500">Guides &amp; Services</Link>
           <span>/</span>
           <span className="text-gray-800 font-medium">{article.category}</span>
         </nav>
 
         <span className="inline-block bg-indigo-50 text-indigo-600 text-xs font-bold px-3 py-1 rounded-full mb-4">
-          {article.category} • {article.readTime}
+          {article.category} | {article.readTime}
         </span>
         <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-4">
           {article.title}
@@ -70,7 +70,7 @@ export default function ArticlePage() {
           {article.summary}
         </p>
 
-        <div className="space-y-8 bg-white border border-gray-200 rounded-2xl p-6 sm:p-10 shadow-sm mb-10">
+        <div className="space-y-8 bg-white border border-gray-200 rounded-xl p-6 sm:p-10 shadow-sm mb-10">
           {article.sections.map((sec) => (
             <section key={sec.heading}>
               <h2 className="text-2xl font-bold text-gray-900 mb-3">{sec.heading}</h2>
@@ -91,30 +91,30 @@ export default function ArticlePage() {
           </section>
         </div>
 
-        <div className="bg-zinc-950 text-white rounded-2xl p-8 text-center mb-12">
-          <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Croydon or Surrey?</h2>
-          <p className="text-zinc-300 text-sm mb-6 max-w-xl mx-auto">
-            Our mobile fitting vans arrive in 45-60 minutes with budget, mid-range, and premium tyres ready to fit on-site.
+        <div className="bg-zinc-950 text-white rounded-xl p-8 text-center mb-12">
+          <h2 className="text-2xl font-extrabold mb-2">Need Urgent Mobile Tyre Help in Croydon, South London & Surrey?</h2>
+          <p className="text-gray-300 text-sm mb-6 max-w-xl mx-auto">
+            Our mobile fitting vans arrive in 45-60 minutes with car, EV, run-flat, and commercial van tyres ready to fit on-site.
           </p>
-          <a href="tel:02046346185" className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3.5 rounded-2xl text-base">
+          <a href="tel:02046346185" className="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-3.5 rounded-xl text-base">
             Call Dispatch Now: 020 4634 6185
           </a>
         </div>
 
         <div className="grid sm:grid-cols-3 gap-4 mb-10">
           {relatedArticles.map((rel) => (
-            <Link key={rel.slug} to={`/guides/${rel.slug}`} className="bg-white border border-gray-200 rounded-2xl p-5 hover:border-indigo-500 transition">
-              <span className="text-xs font-bold text-indigo-600 block mb-1">{rel.category}</span>
+            <Link key={rel.slug} to={/guides/ + rel.slug} className="bg-white border border-gray-200 rounded-xl p-5 hover:border-indigo-500 transition">
+              <span className="text-xs font-bold text-indigo-600 hover:text-indigo-500 block mb-1">{rel.category}</span>
               <h3 className="font-bold text-sm text-gray-900">{rel.title}</h3>
             </Link>
           ))}
         </div>
 
-        <div className="bg-white border border-gray-200 rounded-2xl p-6">
+        <div className="bg-white border border-gray-200 rounded-xl p-6">
           <h3 className="font-bold text-base mb-3">Popular Mobile Tyre Fitting Areas</h3>
           <div className="flex flex-wrap gap-2">
             {localHubs.map((loc) => (
-              <Link key={loc.slug} to={`/mobile-tyre-fitting-${loc.slug}`} className="text-xs bg-gray-100 hover:bg-indigo-50 text-gray-700 hover:text-indigo-600 px-3 py-1.5 rounded-full font-medium">
+              <Link key={loc.slug} to={/mobile-tyre-fitting- + loc.slug} className="text-xs bg-gray-100 hover:bg-indigo-50 text-gray-700 px-3 py-1.5 rounded-full font-medium">
                 Mobile Tyres {loc.name}
               </Link>
             ))}
