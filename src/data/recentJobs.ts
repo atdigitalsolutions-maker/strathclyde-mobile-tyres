@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Purley Way", locationDetail: "CR0 A23 Retail Park", tyresFitted: "2x Michelin Pilot Sport 5 (225/40 R18)", vehicle: "Volkswagen Golf GTI", responseTime: "40 mins", notes: "Emergency kerb impact replacement completed safely in retail car park off the A23." },
+  { area: "Bromley", locationDetail: "BR1 Widmore Road", tyresFitted: "1x Locking Wheel Nut Extraction + New Tyre", vehicle: "Range Rover Evoque", responseTime: "45 mins", notes: "Removed rounded factory locking nut without marking diamond-cut alloy and fitted Pirelli SUV tyre." },
+  { area: "Sutton", locationDetail: "SM1 High Street", tyresFitted: "2x Hankook iON evo Acoustic EV (235/45 R18)", vehicle: "Tesla Model 3", responseTime: "42 mins", notes: "Fitted acoustic foam EV tyres using Tesla rubber jacking pucks on customer driveway." },
+  { area: "Caterham", locationDetail: "CR3 Godstone Road", tyresFitted: "1x BSAU159 Internal Puncture Repair", vehicle: "Ford Puma", responseTime: "28 mins", notes: "Permanent internal mushroom plug repair after nail puncture near M25 Junction 6." },
+  { area: "Mitcham", locationDetail: "CR4 London Road", tyresFitted: "2x Continental VanContact 4Season (205/65 R16C)", vehicle: "Vauxhall Vivaro", responseTime: "46 mins", notes: "Heavy-duty commercial van tyres fitted on-site for local electrical contractor." },
+  { area: "Beckenham", locationDetail: "BR3 Croydon Road", tyresFitted: "2x Bridgestone Turanza 6 (205/55 R16)", vehicle: "Audi A3 Sportback", responseTime: "39 mins", notes: "Scheduled morning home appointment with new valves and digital wheel balancing." }
+];
