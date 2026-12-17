@@ -51,11 +51,11 @@ export default function Coverage() {
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:0141 000 0000"
+              href="tel:0141 673 0420"
               className="inline-flex items-center gap-3 bg-sky-600 text-white hover:bg-sky-500 transition-colors text-white font-semibold px-8 py-4 rounded-2xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0141 000 0000
+              Call 0141 673 0420
             </a>
           </div>
 

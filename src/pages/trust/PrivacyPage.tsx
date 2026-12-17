@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">Strathclyde <span className="text-sky-400">Mobile Tyres</span></Link>
-          <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 000 0000</a>
+          <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 673 0420</a>
         </div>
       </header>
       <main className="max-w-4xl mx-auto px-4 py-12">
@@ -21,7 +21,7 @@ export default function PrivacyPage() {
           <p className="text-sm text-gray-500">Last updated: 2026 | Strathclyde Mobile Tyres (strathclydemobiletyres.co.uk)</p>
           <h2 className="text-xl font-bold">1. Information We Collect</h2>
           <p className="text-gray-700 text-sm leading-relaxed">
-            When you request a mobile tyre quote, book an emergency call-out, or contact Strathclyde Mobile Tyres by telephone (0141 000 0000) or online form, we collect only the details required to fulfil your service: your name, contact phone number, vehicle registration or tyre size, and fitting location address or GPS coordinates.
+            When you request a mobile tyre quote, book an emergency call-out, or contact Strathclyde Mobile Tyres by telephone (0141 673 0420) or online form, we collect only the details required to fulfil your service: your name, contact phone number, vehicle registration or tyre size, and fitting location address or GPS coordinates.
           </p>
           <h2 className="text-xl font-bold">2. How We Use Your Information</h2>
           <p className="text-gray-700 text-sm leading-relaxed">

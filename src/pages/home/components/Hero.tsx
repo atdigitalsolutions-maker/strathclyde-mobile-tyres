@@ -34,11 +34,11 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="tel:0141 000 0000"
+              href="tel:0141 673 0420"
               className="flex items-center justify-center gap-2 bg-sky-600 text-white hover:bg-sky-500 transition-colors text-white font-semibold text-base px-8 py-4 rounded-2xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0141 000 0000
+              Call 0141 673 0420
             </a>
             <button
               onClick={scrollToServices}

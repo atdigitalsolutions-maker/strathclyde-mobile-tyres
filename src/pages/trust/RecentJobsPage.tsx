@@ -22,7 +22,7 @@ export default function RecentJobsPage() {
           </Link>
           <div className="flex items-center gap-4">
             <Link to="/about" className="text-sm text-gray-300 hover:text-white hidden sm:inline">About Us</Link>
-            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 000 0000</a>
+            <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 673 0420</a>
           </div>
         </div>
       </header>
@@ -55,7 +55,7 @@ export default function RecentJobsPage() {
         <div className="bg-zinc-950 text-white rounded-xl p-8 text-center mb-12">
           <h2 className="text-2xl font-extrabold mb-2">Need a Mobile Tyre Technician Today?</h2>
           <p className="text-gray-300 text-sm mb-6">Call our 24/7 dispatch line for immediate pricing and arrival times across Glasgow & Strathclyde.</p>
-          <a href="tel:0141 000 0000" className="inline-block bg-sky-600 hover:bg-sky-500 text-white font-bold px-8 py-3.5 rounded-xl">Call Now: 0141 000 0000</a>
+          <a href="tel:0141 673 0420" className="inline-block bg-sky-600 hover:bg-sky-500 text-white font-bold px-8 py-3.5 rounded-xl">Call Now: 0141 673 0420</a>
         </div>
 
         <div className="bg-white border border-gray-200 rounded-xl p-6">

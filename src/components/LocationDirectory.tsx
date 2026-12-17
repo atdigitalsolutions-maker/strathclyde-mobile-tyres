@@ -11,7 +11,7 @@ export default function LocationDirectory() {
           Areas We Cover Across Glasgow &amp; Strathclyde ({locationMicrosites.length} Locations)
         </h2>
         <p className="text-slate-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (0141 000 0000)
+          Click any town or village below for 24/7 local mobile tyre fitting &amp; roadside call-out (0141 673 0420)
         </p>
         <div className="mb-12 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4"><div><h3 className="text-lg font-bold text-white">Tyre Safety Guides &amp; Mobile Services</h3><p className="text-zinc-400 text-sm">Read our guides on UK 1.6mm tread law, BSAU159 puncture repairs, run-flats, and locking wheel nut removal.</p></div><Link to="/guides" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-5 py-2.5 rounded-2xl text-sm whitespace-nowrap">Browse Guides &amp; Services</Link></div>
           <div className="space-y-10">

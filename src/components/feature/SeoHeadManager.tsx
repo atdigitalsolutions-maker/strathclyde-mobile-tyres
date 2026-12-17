@@ -10,7 +10,7 @@ const HOME = {
   title:
     "Strathclyde Mobile Tyres Glasgow | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "Strathclyde Mobile Tyres provides professional mobile tyre fitting across Glasgow, Paisley, Paisley, Paisley and Strathclyde & Lanarkshire. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0141 000 0000.",
+    "Strathclyde Mobile Tyres provides professional mobile tyre fitting across Glasgow, Paisley, Paisley, Paisley and Strathclyde & Lanarkshire. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0141 673 0420.",
   keywords:
     "mobile tyre fitting Glasgow, Glasgow mobile tyres, tyre fitting at home Glasgow, emergency tyre fitting Glasgow, 24 hour tyre fitting Glasgow, mobile tyre fitting Lanarkshire, puncture repair Glasgow, mobile tyre fitting Paisley, mobile tyre fitting Paisley",
 };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact Strathclyde Mobile Tyres | Glasgow Mobile Tyre Fitting",
       description:
-        "Contact Strathclyde Mobile Tyres for mobile tyre fitting in Glasgow. Call 0141 000 0000 for quotes, bookings and 24/7 emergency service across Strathclyde & Lanarkshire.",
+        "Contact Strathclyde Mobile Tyres for mobile tyre fitting in Glasgow. Call 0141 673 0420 for quotes, bookings and 24/7 emergency service across Strathclyde & Lanarkshire.",
       keywords:
         "contact Strathclyde Mobile Tyres, mobile tyre fitting Glasgow contact, tyre fitting quote Glasgow",
       canonical: `${SITE_URL}/contact`,

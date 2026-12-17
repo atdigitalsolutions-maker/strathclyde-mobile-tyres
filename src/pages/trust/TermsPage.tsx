@@ -12,7 +12,7 @@ export default function TermsPage() {
       <header className="sticky top-0 z-50 bg-zinc-950 text-white px-4 py-4 border-b border-gray-800">
         <div className="max-w-4xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl">Strathclyde <span className="text-sky-400">Mobile Tyres</span></Link>
-          <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 000 0000</a>
+          <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 673 0420</a>
         </div>
       </header>
       <main className="max-w-4xl mx-auto px-4 py-12">

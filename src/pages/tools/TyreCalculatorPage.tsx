@@ -76,8 +76,8 @@ export default function TyreCalculatorPage() {
             <Link to="/areas" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
               100 Areas
             </Link>
-            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
-              Call 24/7: 0141 000 0000
+            <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
+              Call 24/7: 0141 673 0420
             </a>
           </div>
         </div>
@@ -267,16 +267,16 @@ export default function TyreCalculatorPage() {
             </h3>
             <p className="text-sm mb-4">
               {isIllegal
-                ? "Driving with tread below 1.6mm or a sidewall bulge is an immediate MOT failure and carries a fine of up to GBP 2,500 and 3 penalty points per illegal tyre. Call Strathclyde Mobile Tyres on 0141 000 0000 for fast mobile fitting."
+                ? "Driving with tread below 1.6mm or a sidewall bulge is an immediate MOT failure and carries a fine of up to GBP 2,500 and 3 penalty points per illegal tyre. Call Strathclyde Mobile Tyres on 0141 673 0420 for fast mobile fitting."
                 : isAdvisory
                 ? "Your tread is above the 1.6mm legal minimum, but wet stopping distances increase sharply below 3.0mm. Book a convenient mobile replacement before wet weather."
                 : "Your tread depth is comfortably above the 1.6mm legal minimum. Continue checking tyre pressures monthly."}
             </p>
             <a
-              href="tel:0141 000 0000"
+              href="tel:0141 673 0420"
               className="inline-block bg-sky-600 hover:bg-sky-500 text-white font-bold px-6 py-3 rounded-xl text-sm"
             >
-              Book Mobile Tyre Fitting: 0141 000 0000
+              Book Mobile Tyre Fitting: 0141 673 0420
             </a>
           </div>
         </section>

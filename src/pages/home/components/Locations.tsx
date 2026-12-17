@@ -5,7 +5,7 @@ const location = {
   address: "Glasgow & Strathclyde",
   city: "Glasgow",
   postcode: "",
-  phone: "0141 000 0000",
+  phone: "0141 673 0420",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   image:
     "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",

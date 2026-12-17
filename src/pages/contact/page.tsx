@@ -7,7 +7,7 @@ const location = {
   address: "Glasgow & Strathclyde",
   city: "Glasgow",
   postcode: "",
-  phone: "0141 000 0000",
+  phone: "0141 673 0420",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
@@ -17,8 +17,8 @@ const contactCards = [
   {
     icon: "ri-phone-line",
     title: "Call Us",
-    lines: ["0141 000 0000"],
-    action: "tel:0141 000 0000",
+    lines: ["0141 673 0420"],
+    action: "tel:0141 673 0420",
     actionText: "Call Now",
   },
   {
@@ -339,11 +339,11 @@ export default function ContactPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="tel:0141 000 0000"
+              href="tel:0141 673 0420"
               className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-sky-600 text-sm font-semibold px-7 py-3.5 rounded-2xl transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0141 000 0000
+              0141 673 0420
             </a>
           </div>
         </div>

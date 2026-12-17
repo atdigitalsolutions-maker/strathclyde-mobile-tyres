@@ -8,7 +8,7 @@ const schemas = [
     "name": "Strathclyde Mobile Tyres",
     "description": "Professional mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
-    "telephone": "0141 000 0000",
+    "telephone": "0141 673 0420",
     "priceRange": "GBP GBP ",
     "currenciesAccepted": "GBP",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Glasgow?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire. If you have a blowout or puncture, call 0141 000 0000 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire. If you have a blowout or puncture, call 0141 673 0420 and we will come to you  -  day or night."
         }
       }
     ]

@@ -25,8 +25,8 @@ export default function GuidesHub() {
             <Link to="/areas" className="text-sm text-gray-300 hover:text-white hidden sm:inline">
               100 Coverage Areas
             </Link>
-            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
-              Call 24/7: 0141 000 0000
+            <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">
+              Call 24/7: 0141 673 0420
             </a>
           </div>
         </div>

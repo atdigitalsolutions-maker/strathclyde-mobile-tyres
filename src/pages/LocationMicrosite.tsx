@@ -16,7 +16,7 @@ export default function LocationMicrosite() {
   useEffect(() => {
     document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | Strathclyde Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Strathclyde Mobile Tyres on 0141 000 0000.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call Strathclyde Mobile Tyres on 0141 673 0420.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -30,7 +30,7 @@ export default function LocationMicrosite() {
       "@type": "AutoRepair",
       name: `Strathclyde Mobile Tyres - ${location.name}`,
       url: `https://strathclydemobiletyres.co.uk/mobile-tyre-fitting-${location.slug}`,
-      telephone: "+441410000000",
+      telephone: "+441416730420",
       priceRange: "}",
       description: `24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal in ${location.name} (${location.postcodes}) and along ${location.keyRoads}.`,
       areaServed: {
@@ -62,10 +62,10 @@ export default function LocationMicrosite() {
             Strathclyde <span className="text-sky-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:0141 000 0000"
+            href="tel:0141 673 0420"
             className="bg-sky-600 text-white hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-2xl text-sm sm:text-base"
           >
-            Call 24/7: 0141 000 0000
+            Call 24/7: 0141 673 0420
           </a>
         </div>
       </header>
@@ -86,10 +86,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:0141 000 0000"
+            href="tel:0141 673 0420"
             className="bg-sky-600 text-white hover:bg-sky-500 text-white font-bold px-8 py-4 rounded-2xl text-lg"
           >
-            Call Now: 0141 000 0000
+            Call Now: 0141 673 0420
           </a>
           <Link
             to="/#quote"
@@ -149,7 +149,7 @@ export default function LocationMicrosite() {
       <footer className="border-t border-zinc-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
           (c) {new Date().getFullYear()} Strathclyde Mobile Tyres {" "}
-          strathclydemobiletyres.co.uk  24/7 Dispatch: 0141 000 0000
+          strathclydemobiletyres.co.uk  24/7 Dispatch: 0141 673 0420
         </p>
       </footer>
     </div>

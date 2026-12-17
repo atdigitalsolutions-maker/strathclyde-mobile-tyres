@@ -16,7 +16,7 @@ export const siteArticles: ContentArticle[] = [
     category: "Core Service",
     title: "24/7 Emergency Mobile Tyre Fitting in Glasgow & Strathclyde",
     metaTitle: "24/7 Emergency Mobile Tyre Fitting Glasgow | Strathclyde Mobile Tyres",
-    metaDescription: "Stranded with a blowout or flat tyre in Glasgow, Paisley, East Kilbride or Hamilton? Our mobile vans reach you in 45-60 mins day or night. Call 0141 000 0000.",
+    metaDescription: "Stranded with a blowout or flat tyre in Glasgow, Paisley, East Kilbride or Hamilton? Our mobile vans reach you in 45-60 mins day or night. Call 0141 673 0420.",
     readTime: "4 min read",
     summary: "When a tyre blows out on the M8, M74, M77, or outside your home in Glasgow, towing your vehicle to a fixed depot wastes hours. Our 24/7 rapid-response vans bring the tyre workshop straight to your vehicle.",
     sections: [
@@ -26,7 +26,7 @@ export const siteArticles: ContentArticle[] = [
     ],
     faqs: [
       { question: "How fast can you reach me in Glasgow or Lanarkshire?", answer: "Our average arrival time is 45 to 60 minutes depending on traffic along the M8, M74, and M77." },
-      { question: "Do I need to know my tyre size before calling?", answer: "No. Simply give our team your vehicle registration on 0141 000 0000 and we will confirm the exact specification." }
+      { question: "Do I need to know my tyre size before calling?", answer: "No. Simply give our team your vehicle registration on 0141 673 0420 and we will confirm the exact specification." }
     ]
   },
   {
@@ -34,7 +34,7 @@ export const siteArticles: ContentArticle[] = [
     category: "Core Service",
     title: "Mobile Puncture Repairs to British Standard BSAU159",
     metaTitle: "Mobile Puncture Repair Glasgow & Strathclyde | BSAU159 Certified",
-    metaDescription: "Safe, permanent mobile puncture repairs carried out at your home or workplace in Glasgow, Paisley & Lanarkshire to BSAU159. Call 0141 000 0000.",
+    metaDescription: "Safe, permanent mobile puncture repairs carried out at your home or workplace in Glasgow, Paisley & Lanarkshire to BSAU159. Call 0141 673 0420.",
     readTime: "5 min read",
     summary: "Not every nail or screw in your tread requires a brand-new tyre. If the puncture meets strict UK safety rules, our mobile technicians carry out a permanent internal repair on your driveway.",
     sections: [
@@ -67,12 +67,12 @@ export const siteArticles: ContentArticle[] = [
     category: "Local Road Guides",
     title: "M8, M74, M77 & Clyde Tunnel Roadside Tyre Breakdown Guide",
     metaTitle: "M8, M74, M77 & Clyde Tunnel Roadside Tyre Guide | Strathclyde Mobile Tyres",
-    metaDescription: "What to do if you suffer a flat tyre or blowout on the M8 Glasgow, M74 Lanarkshire, M77 Ayrshire corridor, or Clyde Tunnel. Call 0141 000 0000 24/7.",
+    metaDescription: "What to do if you suffer a flat tyre or blowout on the M8 Glasgow, M74 Lanarkshire, M77 Ayrshire corridor, or Clyde Tunnel. Call 0141 673 0420 24/7.",
     readTime: "4 min read",
     summary: "High-speed Strathclyde motorways such as the M8 through Glasgow, M74 South Lanarkshire, M77 Newton Mearns, and the A739 Clyde Tunnel leave little margin for error during a puncture.",
     sections: [
       { heading: "Safe Stopping Procedure on Glasgow Motorways & Clyde Tunnel", body: "Never stop inside the Clyde Tunnel or on an elevated M8 flyover unless the car is completely immobilised. Keep a steady grip on the wheel, signal early, and exit at the nearest off-slip or wide hard shoulder with front wheels turned left." },
-      { heading: "24/7 Mobile Van Dispatch Across Strathclyde", body: "Switch on your hazard lights, exit from the passenger side behind the safety barrier, and call Strathclyde Mobile Tyres on 0141 000 0000 with your nearest junction number. Our vans reach Glasgow, Paisley, East Kilbride, Hamilton, and Coatbridge in 45 to 60 minutes." }
+      { heading: "24/7 Mobile Van Dispatch Across Strathclyde", body: "Switch on your hazard lights, exit from the passenger side behind the safety barrier, and call Strathclyde Mobile Tyres on 0141 673 0420 with your nearest junction number. Our vans reach Glasgow, Paisley, East Kilbride, Hamilton, and Coatbridge in 45 to 60 minutes." }
     ],
     faqs: [
       { question: "Do you cover Glasgow Airport (M8 J28) and Hillington Park?", answer: "Yes. Our mobile vans cover Glasgow Airport pick-up zones, long-stay car parks, and Hillington Industrial Estate 24/7." }
@@ -131,7 +131,7 @@ export const siteArticles: ContentArticle[] = [
     category: "Specialist Guides",
     title: "Commercial Van & Fleet Mobile Tyre Fitting in Glasgow & Lanarkshire",
     metaTitle: "Commercial Van & Fleet Mobile Tyre Fitting Glasgow | Strathclyde Mobile Tyres",
-    metaDescription: "Keep your vans and business fleet moving in Glasgow, Hillington, Eurocentral & East Kilbride. Heavy-duty 8-ply C-rated tyres fitted on-site. Call 0141 000 0000.",
+    metaDescription: "Keep your vans and business fleet moving in Glasgow, Hillington, Eurocentral & East Kilbride. Heavy-duty 8-ply C-rated tyres fitted on-site. Call 0141 673 0420.",
     readTime: "4 min read",
     summary: "Every hour a delivery van or company vehicle sits waiting at a depot costs money. Our mobile service fits heavy-duty tyres at your yard, industrial estate, or roadside.",
     sections: [

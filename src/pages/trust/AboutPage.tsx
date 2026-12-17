@@ -21,7 +21,7 @@ export default function AboutPage() {
           <div className="flex items-center gap-4">
             <Link to="/recent-jobs" className="text-sm text-gray-300 hover:text-white hidden sm:inline">Recent Jobs</Link>
             <Link to="/guides" className="text-sm text-gray-300 hover:text-white hidden sm:inline">Guides</Link>
-            <a href="tel:0141 000 0000" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 000 0000</a>
+            <a href="tel:0141 673 0420" className="bg-sky-600 hover:bg-sky-500 text-white font-bold px-4 py-2 rounded-xl text-sm">Call 24/7: 0141 673 0420</a>
           </div>
         </div>
       </header>
@@ -52,7 +52,7 @@ export default function AboutPage() {
           <h2 className="text-2xl font-bold">24/7 Dispatch &amp; Contact Details</h2>
           <p className="text-gray-700">
             <strong>Service Area:</strong> Glasgow & Strathclyde<br />
-            <strong>24/7 Emergency &amp; Booking Line:</strong> <a href="tel:0141 000 0000" className="text-sky-600 hover:text-indigo-500 font-bold">0141 000 0000</a><br />
+            <strong>24/7 Emergency &amp; Booking Line:</strong> <a href="tel:0141 673 0420" className="text-sky-600 hover:text-indigo-500 font-bold">0141 673 0420</a><br />
             <strong>Email Enquiries:</strong> info@strathclydemobiletyres.co.uk
           </p>
         </div>
