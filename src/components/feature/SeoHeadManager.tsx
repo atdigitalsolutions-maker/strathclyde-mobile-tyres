@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Glasgow Depot | Strathclyde Mobile Tyres",
       description:
-        "Visit Strathclyde Mobile Tyres at our Glasgow depot on 24/7 Mobile Service  -  Glasgow & Strathclyde. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Strathclyde Mobile Tyres at our Glasgow depot on 24/7 Mobile Service - Glasgow & Strathclyde. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Glasgow depot, tyre shop Glasgow, Strathclyde Mobile Tyres location, Glasgow tyre centre",
       canonical: `${SITE_URL}/locations`,

@@ -120,7 +120,7 @@ export const siteArticles: ContentArticle[] = [
     summary: "Choosing the right tyre compound for Scottish winter rain, frost, slush, and sub-zero mornings dramatically shortens stopping distances and extends tread life.",
     sections: [
       { heading: "How Temperature & Compound Affect Stopping Distance", body: "Standard summer tyres stiffen below 7C, whereas high-silica all-season and winter compounds stay flexible for shorter wet and icy braking across Strathclyde." },
-      { heading: "Why All-Season Tyres Are Ideal for Glasgow Drivers", body: "Three-peak mountain snowflake (3PMSF) all-season tyres such as Michelin CrossClimate 2 combine summer stability with deep water-clearing channels—eliminating twice-yearly swaps." }
+      { heading: "Why All-Season Tyres Are Ideal for Glasgow Drivers", body: "Three-peak mountain snowflake (3PMSF) all-season tyres such as Michelin CrossClimate 2 combine summer stability with deep water-clearing channels - eliminating twice-yearly swaps." }
     ],
     faqs: [
       { question: "Can I drive on all-season tyres all year round in Scotland?", answer: "Yes. All-season tyres handle both mild Scottish summers and cold wet winter commutes without rapid tread wear." }
@@ -154,7 +154,7 @@ export const siteArticles: ContentArticle[] = [
       { heading: "Why Leisure & 4x4 Tyres Need Age Checks Before Touring", body: "Stationary parking and UV exposure cause sidewall cracking long before tread wears down. We supply and fit fresh DOT-stamped CP-rated camping tyres across Glasgow, Dumbarton, Paisley, and Lanarkshire." }
     ],
     faqs: [
-      { question: "How do I check the age of my caravan or motorhome tyres?", answer: "Check the 4-digit DOT stamp on the sidewall—for example, 1822 means week 18 of 2022." }
+      { question: "How do I check the age of my caravan or motorhome tyres?", answer: "Check the 4-digit DOT stamp on the sidewall - for example, 1822 means week 18 of 2022." }
     ]
   },
   {

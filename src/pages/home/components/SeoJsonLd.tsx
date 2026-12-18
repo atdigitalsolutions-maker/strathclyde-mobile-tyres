@@ -60,7 +60,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Home Mobile Tyre Fitting",
-            "description": "Tyre fitting at your home in Glasgow  -  no need to visit a garage."
+            "description": "Tyre fitting at your home in Glasgow - no need to visit a garage."
           }
         },
         {
@@ -130,7 +130,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Margaret Docherty" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room.",
+        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient - didn't have to take time off or sit in a waiting room.",
         "datePublished": "2026-06-14"
       },
       {
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Glasgow do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Glasgow  -  City Centre, West End, East End, South Side and Paisley  -  plus Paisley, Paisley, Paisley, Paisley, Paisley, Paisley, Paisley and across Strathclyde & Lanarkshire."
+          "text": "We cover all of Glasgow - City Centre, West End, East End, South Side and Paisley - plus Paisley, Paisley, Paisley, Paisley, Paisley, Paisley, Paisley and across Strathclyde & Lanarkshire."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Glasgow?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire. If you have a blowout or puncture, call 0141 673 0420 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Glasgow and Strathclyde & Lanarkshire. If you have a blowout or puncture, call 0141 673 0420 and we will come to you - day or night."
         }
       }
     ]
